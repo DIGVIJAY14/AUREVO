@@ -1,0 +1,601 @@
+User ID,User Age,Gender,Subscription Type (Free/Pro),Subscription Start Year,Listening Hours per Week,Favorite Genre,Region,Country,Device Type,Platform ID
+USR0001,23,Male,Pro,2023,39,Rock,Europe,USA,Desktop,SPOTIFY_GLOBAL
+USR0002,16,Male,Free,2024,16,Hip-Hop,Asia,Australia,Tablet,SPOTIFY_GLOBAL
+USR0003,27,Female,Pro,2020,2,EDM,Europe,UK,Mobile,SPOTIFY_GLOBAL
+USR0004,27,Female,Free,2026,15,Indie,South America,USA,Desktop,SPOTIFY_GLOBAL
+USR0005,40,Female,Free,2023,26,Hip-Hop,Middle East,USA,Tablet,SPOTIFY_GLOBAL
+USR0006,25,Male,Free,2025,33,EDM,Europe,Australia,Desktop,SPOTIFY_GLOBAL
+USR0007,18,Female,Free,2024,36,Rock,Middle East,India,Mobile,SPOTIFY_GLOBAL
+USR0008,21,Female,Free,2026,10,Pop,Europe,India,Mobile,SPOTIFY_GLOBAL
+USR0009,27,Male,Pro,2023,38,EDM,Europe,UK,Mobile,SPOTIFY_GLOBAL
+USR0010,32,Female,Pro,2026,24,EDM,Europe,USA,Mobile,SPOTIFY_GLOBAL
+USR0011,26,Female,Pro,2024,27,EDM,Asia,UAE,Desktop,SPOTIFY_GLOBAL
+USR0012,17,Female,Pro,2025,26,Indie,South America,USA,Mobile,SPOTIFY_GLOBAL
+USR0013,40,Female,Free,2026,36,Classical,Middle East,Australia,Desktop,SPOTIFY_GLOBAL
+USR0014,19,Female,Pro,2026,18,Rock,South America,Australia,Mobile,SPOTIFY_GLOBAL
+USR0015,33,Male,Free,2021,16,Rock,Europe,USA,Mobile,SPOTIFY_GLOBAL
+USR0016,21,Male,Free,2026,23,Indie,South America,UK,Tablet,SPOTIFY_GLOBAL
+USR0017,41,Female,Pro,2025,28,Classical,South America,UAE,Desktop,SPOTIFY_GLOBAL
+USR0018,26,Male,Free,2026,20,Rock,South America,Germany,Tablet,SPOTIFY_GLOBAL
+USR0019,25,Male,Pro,2025,40,EDM,Europe,UK,Tablet,SPOTIFY_GLOBAL
+USR0020,24,Male,Free,2023,37,Rock,Asia,UAE,Desktop,SPOTIFY_GLOBAL
+USR0021,28,Male,Pro,2020,9,Rock,Middle East,Canada,Tablet,SPOTIFY_GLOBAL
+USR0022,38,Female,Free,2020,39,Hip-Hop,North America,UAE,Tablet,SPOTIFY_GLOBAL
+USR0023,29,Female,Free,2020,25,Hip-Hop,North America,UAE,Desktop,SPOTIFY_GLOBAL
+USR0024,27,Male,Free,2025,28,Pop,North America,USA,Mobile,SPOTIFY_GLOBAL
+USR0025,39,Female,Pro,2025,4,Rock,Asia,UAE,Desktop,SPOTIFY_GLOBAL
+USR0026,38,Female,Pro,2023,33,Classical,North America,UK,Mobile,SPOTIFY_GLOBAL
+USR0027,41,Male,Pro,2020,5,Rock,Asia,UAE,Tablet,SPOTIFY_GLOBAL
+USR0028,27,Female,Free,2022,8,Classical,Asia,UK,Mobile,SPOTIFY_GLOBAL
+USR0029,36,Male,Free,2022,5,EDM,North America,UAE,Mobile,SPOTIFY_GLOBAL
+USR0030,36,Male,Pro,2021,37,Hip-Hop,Asia,Germany,Tablet,SPOTIFY_GLOBAL
+USR0031,37,Female,Pro,2024,29,Hip-Hop,South America,Germany,Mobile,SPOTIFY_GLOBAL
+USR0032,40,Male,Free,2025,18,Hip-Hop,Middle East,UK,Tablet,SPOTIFY_GLOBAL
+USR0033,39,Male,Free,2024,36,Pop,Asia,Germany,Desktop,SPOTIFY_GLOBAL
+USR0034,36,Male,Free,2022,40,Indie,Asia,Germany,Desktop,SPOTIFY_GLOBAL
+USR0035,24,Male,Pro,2024,13,Indie,Asia,USA,Mobile,SPOTIFY_GLOBAL
+USR0036,26,Male,Free,2026,1,Rock,South America,Canada,Desktop,SPOTIFY_GLOBAL
+USR0037,24,Male,Pro,2020,30,Classical,Europe,UAE,Tablet,SPOTIFY_GLOBAL
+USR0038,37,Female,Pro,2023,39,Classical,Europe,Canada,Mobile,SPOTIFY_GLOBAL
+USR0039,44,Female,Free,2022,24,Hip-Hop,Europe,Canada,Mobile,SPOTIFY_GLOBAL
+USR0040,32,Female,Free,2023,32,Rock,Middle East,India,Tablet,SPOTIFY_GLOBAL
+USR0041,21,Female,Pro,2025,27,EDM,Asia,Canada,Mobile,SPOTIFY_GLOBAL
+USR0042,30,Female,Pro,2025,19,Hip-Hop,North America,Canada,Mobile,SPOTIFY_GLOBAL
+USR0043,37,Female,Pro,2024,13,Rock,Middle East,Canada,Tablet,SPOTIFY_GLOBAL
+USR0044,37,Male,Pro,2022,39,EDM,South America,UAE,Mobile,SPOTIFY_GLOBAL
+USR0045,36,Female,Free,2025,12,Indie,South America,USA,Mobile,SPOTIFY_GLOBAL
+USR0046,32,Male,Pro,2020,26,Rock,Middle East,Germany,Desktop,SPOTIFY_GLOBAL
+USR0047,19,Male,Free,2024,15,Hip-Hop,Asia,Australia,Desktop,SPOTIFY_GLOBAL
+USR0048,24,Female,Pro,2021,30,Pop,North America,Australia,Desktop,SPOTIFY_GLOBAL
+USR0049,19,Female,Pro,2020,19,Classical,Europe,UAE,Tablet,SPOTIFY_GLOBAL
+USR0050,29,Male,Free,2022,5,Pop,South America,USA,Mobile,SPOTIFY_GLOBAL
+USR0051,23,Female,Free,2022,33,Indie,North America,USA,Tablet,SPOTIFY_GLOBAL
+USR0052,18,Male,Pro,2024,15,Rock,South America,UK,Tablet,SPOTIFY_GLOBAL
+USR0053,16,Male,Free,2022,13,Classical,Europe,Germany,Mobile,SPOTIFY_GLOBAL
+USR0054,29,Male,Free,2020,34,Classical,South America,India,Desktop,SPOTIFY_GLOBAL
+USR0055,20,Male,Free,2026,7,Indie,North America,Canada,Mobile,SPOTIFY_GLOBAL
+USR0056,30,Female,Pro,2024,1,Indie,Middle East,Canada,Desktop,SPOTIFY_GLOBAL
+USR0057,44,Male,Pro,2022,15,Rock,Europe,UAE,Mobile,SPOTIFY_GLOBAL
+USR0058,16,Male,Free,2026,27,Indie,Asia,India,Mobile,SPOTIFY_GLOBAL
+USR0059,33,Female,Free,2021,15,Pop,Middle East,Canada,Tablet,SPOTIFY_GLOBAL
+USR0060,19,Female,Free,2022,36,EDM,Middle East,Canada,Desktop,SPOTIFY_GLOBAL
+USR0061,24,Female,Pro,2024,19,Rock,North America,India,Desktop,SPOTIFY_GLOBAL
+USR0062,38,Male,Free,2024,28,Classical,Europe,USA,Desktop,SPOTIFY_GLOBAL
+USR0063,45,Male,Free,2024,20,Classical,Middle East,USA,Tablet,SPOTIFY_GLOBAL
+USR0064,27,Female,Free,2020,8,Indie,North America,Germany,Desktop,SPOTIFY_GLOBAL
+USR0065,26,Male,Free,2023,21,EDM,North America,USA,Mobile,SPOTIFY_GLOBAL
+USR0066,18,Male,Pro,2020,4,Classical,South America,Germany,Mobile,SPOTIFY_GLOBAL
+USR0067,41,Female,Pro,2020,18,Indie,Europe,UAE,Tablet,SPOTIFY_GLOBAL
+USR0068,40,Male,Pro,2023,18,Classical,North America,Australia,Tablet,SPOTIFY_GLOBAL
+USR0069,41,Female,Free,2022,17,Hip-Hop,Asia,UAE,Desktop,SPOTIFY_GLOBAL
+USR0070,41,Male,Pro,2020,23,Classical,Europe,Australia,Tablet,SPOTIFY_GLOBAL
+USR0071,21,Male,Pro,2020,34,Classical,Europe,USA,Desktop,SPOTIFY_GLOBAL
+USR0072,22,Female,Free,2020,14,Classical,South America,India,Desktop,SPOTIFY_GLOBAL
+USR0073,25,Male,Pro,2020,18,EDM,Middle East,UK,Tablet,SPOTIFY_GLOBAL
+USR0074,36,Female,Pro,2020,11,Hip-Hop,Europe,USA,Desktop,SPOTIFY_GLOBAL
+USR0075,16,Female,Pro,2024,31,Hip-Hop,Europe,USA,Desktop,SPOTIFY_GLOBAL
+USR0076,30,Female,Free,2022,13,Classical,Europe,USA,Mobile,SPOTIFY_GLOBAL
+USR0077,23,Female,Free,2021,37,Indie,South America,UK,Mobile,SPOTIFY_GLOBAL
+USR0078,39,Female,Pro,2023,17,Pop,Europe,Germany,Desktop,SPOTIFY_GLOBAL
+USR0079,27,Male,Pro,2021,4,Pop,South America,Canada,Desktop,SPOTIFY_GLOBAL
+USR0080,17,Female,Free,2023,3,EDM,North America,USA,Desktop,SPOTIFY_GLOBAL
+USR0081,45,Male,Free,2025,29,Classical,Asia,UAE,Tablet,SPOTIFY_GLOBAL
+USR0082,31,Male,Pro,2023,28,Indie,North America,UAE,Mobile,SPOTIFY_GLOBAL
+USR0083,35,Male,Pro,2024,36,EDM,Europe,USA,Mobile,SPOTIFY_GLOBAL
+USR0084,40,Male,Pro,2022,4,Pop,South America,India,Tablet,SPOTIFY_GLOBAL
+USR0085,26,Female,Free,2021,1,Hip-Hop,South America,USA,Mobile,SPOTIFY_GLOBAL
+USR0086,40,Male,Pro,2024,28,Classical,North America,USA,Desktop,SPOTIFY_GLOBAL
+USR0087,17,Male,Free,2022,28,Pop,North America,Australia,Tablet,SPOTIFY_GLOBAL
+USR0088,28,Male,Pro,2022,6,Indie,North America,Canada,Desktop,SPOTIFY_GLOBAL
+USR0089,25,Male,Pro,2020,38,Rock,Asia,Canada,Mobile,SPOTIFY_GLOBAL
+USR0090,31,Female,Pro,2025,9,Rock,Asia,UAE,Tablet,SPOTIFY_GLOBAL
+USR0091,25,Female,Free,2026,27,EDM,Middle East,Canada,Desktop,SPOTIFY_GLOBAL
+USR0092,27,Male,Pro,2021,35,EDM,South America,Canada,Mobile,SPOTIFY_GLOBAL
+USR0093,42,Female,Pro,2021,10,Indie,North America,UK,Tablet,SPOTIFY_GLOBAL
+USR0094,22,Female,Pro,2026,37,Indie,Asia,India,Tablet,SPOTIFY_GLOBAL
+USR0095,37,Male,Free,2024,3,EDM,Asia,Canada,Mobile,SPOTIFY_GLOBAL
+USR0096,41,Female,Pro,2025,12,EDM,Asia,Germany,Mobile,SPOTIFY_GLOBAL
+USR0097,16,Male,Pro,2020,11,Hip-Hop,North America,Australia,Desktop,SPOTIFY_GLOBAL
+USR0098,43,Male,Free,2024,18,Pop,North America,Canada,Desktop,SPOTIFY_GLOBAL
+USR0099,24,Male,Free,2021,8,Indie,Middle East,UK,Mobile,SPOTIFY_GLOBAL
+USR0100,22,Female,Pro,2024,2,EDM,Middle East,Canada,Mobile,SPOTIFY_GLOBAL
+USR0101,28,Female,Free,2021,6,Classical,Asia,USA,Tablet,SPOTIFY_GLOBAL
+USR0102,44,Male,Pro,2021,11,Classical,North America,Australia,Mobile,SPOTIFY_GLOBAL
+USR0103,42,Female,Pro,2024,34,EDM,North America,USA,Mobile,SPOTIFY_GLOBAL
+USR0104,28,Male,Pro,2022,23,Hip-Hop,Middle East,Canada,Mobile,SPOTIFY_GLOBAL
+USR0105,21,Female,Pro,2020,19,Pop,North America,Germany,Mobile,SPOTIFY_GLOBAL
+USR0106,34,Female,Free,2023,13,Indie,North America,Australia,Tablet,SPOTIFY_GLOBAL
+USR0107,21,Male,Free,2025,30,Hip-Hop,Europe,Canada,Mobile,SPOTIFY_GLOBAL
+USR0108,45,Female,Free,2023,32,Hip-Hop,Middle East,USA,Desktop,SPOTIFY_GLOBAL
+USR0109,19,Male,Free,2020,39,Indie,Europe,Germany,Mobile,SPOTIFY_GLOBAL
+USR0110,29,Male,Pro,2022,23,EDM,North America,Canada,Mobile,SPOTIFY_GLOBAL
+USR0111,21,Male,Pro,2022,30,Hip-Hop,Middle East,Canada,Mobile,SPOTIFY_GLOBAL
+USR0112,44,Male,Free,2024,40,Classical,Asia,Canada,Tablet,SPOTIFY_GLOBAL
+USR0113,17,Female,Pro,2026,36,Indie,Asia,UAE,Desktop,SPOTIFY_GLOBAL
+USR0114,27,Female,Pro,2020,9,Rock,Europe,UK,Desktop,SPOTIFY_GLOBAL
+USR0115,31,Female,Pro,2025,9,EDM,Asia,Australia,Desktop,SPOTIFY_GLOBAL
+USR0116,29,Female,Pro,2023,36,Pop,Middle East,Australia,Tablet,SPOTIFY_GLOBAL
+USR0117,22,Female,Free,2026,4,Indie,North America,UAE,Mobile,SPOTIFY_GLOBAL
+USR0118,18,Male,Pro,2026,25,Hip-Hop,North America,UAE,Tablet,SPOTIFY_GLOBAL
+USR0119,40,Female,Free,2023,9,EDM,Asia,Australia,Desktop,SPOTIFY_GLOBAL
+USR0120,30,Female,Pro,2023,1,Rock,Middle East,USA,Desktop,SPOTIFY_GLOBAL
+USR0121,42,Female,Pro,2023,39,Indie,South America,USA,Mobile,SPOTIFY_GLOBAL
+USR0122,28,Female,Pro,2023,3,Rock,Middle East,UK,Desktop,SPOTIFY_GLOBAL
+USR0123,42,Female,Free,2020,11,Hip-Hop,Asia,Germany,Mobile,SPOTIFY_GLOBAL
+USR0124,20,Female,Free,2021,30,Rock,Europe,India,Desktop,SPOTIFY_GLOBAL
+USR0125,24,Male,Free,2023,18,Hip-Hop,Europe,Australia,Tablet,SPOTIFY_GLOBAL
+USR0126,16,Female,Pro,2024,7,EDM,Middle East,USA,Desktop,SPOTIFY_GLOBAL
+USR0127,44,Male,Pro,2023,22,Indie,Europe,India,Tablet,SPOTIFY_GLOBAL
+USR0128,34,Female,Pro,2024,31,Pop,Asia,Canada,Desktop,SPOTIFY_GLOBAL
+USR0129,43,Female,Free,2020,36,EDM,Middle East,India,Desktop,SPOTIFY_GLOBAL
+USR0130,22,Male,Pro,2020,20,Pop,Europe,UK,Desktop,SPOTIFY_GLOBAL
+USR0131,27,Female,Free,2021,36,Indie,Asia,UK,Desktop,SPOTIFY_GLOBAL
+USR0132,42,Female,Free,2020,34,Classical,Asia,Canada,Tablet,SPOTIFY_GLOBAL
+USR0133,36,Male,Free,2021,30,EDM,Europe,UK,Mobile,SPOTIFY_GLOBAL
+USR0134,16,Male,Pro,2020,2,Indie,South America,UK,Tablet,SPOTIFY_GLOBAL
+USR0135,33,Male,Pro,2023,15,Hip-Hop,South America,USA,Desktop,SPOTIFY_GLOBAL
+USR0136,35,Female,Free,2023,4,Rock,Asia,UK,Tablet,SPOTIFY_GLOBAL
+USR0137,44,Male,Free,2023,27,Pop,Middle East,India,Mobile,SPOTIFY_GLOBAL
+USR0138,41,Female,Pro,2020,37,Classical,South America,USA,Mobile,SPOTIFY_GLOBAL
+USR0139,32,Male,Pro,2020,17,Pop,South America,UAE,Desktop,SPOTIFY_GLOBAL
+USR0140,36,Male,Pro,2022,22,Indie,South America,USA,Mobile,SPOTIFY_GLOBAL
+USR0141,29,Male,Free,2025,9,Pop,South America,Canada,Tablet,SPOTIFY_GLOBAL
+USR0142,45,Male,Pro,2021,39,Indie,North America,Australia,Mobile,SPOTIFY_GLOBAL
+USR0143,42,Female,Free,2026,10,EDM,South America,UAE,Tablet,SPOTIFY_GLOBAL
+USR0144,40,Male,Free,2023,9,EDM,North America,Australia,Tablet,SPOTIFY_GLOBAL
+USR0145,30,Male,Pro,2024,18,Classical,Asia,USA,Desktop,SPOTIFY_GLOBAL
+USR0146,44,Female,Free,2020,20,EDM,Middle East,India,Tablet,SPOTIFY_GLOBAL
+USR0147,34,Male,Free,2020,29,Classical,Europe,UAE,Mobile,SPOTIFY_GLOBAL
+USR0148,18,Male,Pro,2025,16,EDM,South America,Canada,Mobile,SPOTIFY_GLOBAL
+USR0149,34,Male,Pro,2022,2,Classical,Middle East,UAE,Desktop,SPOTIFY_GLOBAL
+USR0150,31,Female,Pro,2022,24,Pop,Europe,UAE,Desktop,SPOTIFY_GLOBAL
+USR0151,42,Female,Free,2022,39,Pop,Middle East,UK,Desktop,SPOTIFY_GLOBAL
+USR0152,34,Male,Free,2024,25,Rock,South America,Canada,Desktop,SPOTIFY_GLOBAL
+USR0153,37,Female,Free,2021,39,Rock,North America,Germany,Mobile,SPOTIFY_GLOBAL
+USR0154,24,Female,Free,2023,35,Classical,Europe,India,Desktop,SPOTIFY_GLOBAL
+USR0155,30,Female,Pro,2025,9,EDM,Europe,USA,Desktop,SPOTIFY_GLOBAL
+USR0156,21,Female,Free,2026,28,EDM,Asia,Germany,Mobile,SPOTIFY_GLOBAL
+USR0157,18,Male,Pro,2022,37,Indie,Asia,India,Tablet,SPOTIFY_GLOBAL
+USR0158,45,Female,Free,2024,8,Indie,North America,Canada,Desktop,SPOTIFY_GLOBAL
+USR0159,35,Male,Free,2022,5,EDM,North America,Germany,Desktop,SPOTIFY_GLOBAL
+USR0160,45,Male,Pro,2022,16,Rock,Asia,Germany,Mobile,SPOTIFY_GLOBAL
+USR0161,27,Female,Free,2023,28,Hip-Hop,Asia,UAE,Desktop,SPOTIFY_GLOBAL
+USR0162,22,Female,Free,2023,37,Hip-Hop,Europe,UK,Tablet,SPOTIFY_GLOBAL
+USR0163,44,Female,Free,2020,22,Hip-Hop,South America,UK,Mobile,SPOTIFY_GLOBAL
+USR0164,21,Female,Pro,2021,13,Pop,North America,UAE,Mobile,SPOTIFY_GLOBAL
+USR0165,28,Female,Free,2023,30,Pop,Europe,Germany,Desktop,SPOTIFY_GLOBAL
+USR0166,31,Female,Pro,2021,22,EDM,Middle East,Australia,Mobile,SPOTIFY_GLOBAL
+USR0167,19,Female,Pro,2022,31,Indie,Europe,India,Mobile,SPOTIFY_GLOBAL
+USR0168,35,Female,Free,2023,37,Classical,Europe,UAE,Desktop,SPOTIFY_GLOBAL
+USR0169,22,Female,Pro,2025,30,Pop,Asia,Canada,Mobile,SPOTIFY_GLOBAL
+USR0170,36,Male,Pro,2023,7,Hip-Hop,North America,Australia,Mobile,SPOTIFY_GLOBAL
+USR0171,37,Male,Free,2020,36,Hip-Hop,Asia,Germany,Desktop,SPOTIFY_GLOBAL
+USR0172,21,Female,Free,2020,13,Indie,Europe,Australia,Tablet,SPOTIFY_GLOBAL
+USR0173,18,Male,Free,2026,19,Rock,Asia,USA,Desktop,SPOTIFY_GLOBAL
+USR0174,43,Male,Free,2021,28,EDM,Middle East,Germany,Mobile,SPOTIFY_GLOBAL
+USR0175,21,Female,Free,2021,13,Hip-Hop,Middle East,Canada,Tablet,SPOTIFY_GLOBAL
+USR0176,29,Female,Free,2025,13,Rock,Middle East,USA,Desktop,SPOTIFY_GLOBAL
+USR0177,19,Female,Free,2021,6,EDM,Europe,Canada,Tablet,SPOTIFY_GLOBAL
+USR0178,26,Male,Pro,2021,10,Rock,South America,Canada,Desktop,SPOTIFY_GLOBAL
+USR0179,42,Male,Pro,2021,36,Rock,Europe,UAE,Tablet,SPOTIFY_GLOBAL
+USR0180,19,Female,Free,2025,12,Pop,North America,Canada,Desktop,SPOTIFY_GLOBAL
+USR0181,35,Female,Pro,2020,20,EDM,Middle East,Australia,Mobile,SPOTIFY_GLOBAL
+USR0182,36,Female,Free,2026,1,Classical,Europe,UAE,Tablet,SPOTIFY_GLOBAL
+USR0183,41,Female,Pro,2026,26,Pop,North America,India,Desktop,SPOTIFY_GLOBAL
+USR0184,21,Male,Free,2022,26,Pop,Europe,UAE,Tablet,SPOTIFY_GLOBAL
+USR0185,36,Male,Pro,2023,5,EDM,Europe,UAE,Mobile,SPOTIFY_GLOBAL
+USR0186,40,Male,Pro,2024,8,Classical,Europe,Germany,Desktop,SPOTIFY_GLOBAL
+USR0187,16,Male,Free,2020,35,Hip-Hop,Asia,UK,Desktop,SPOTIFY_GLOBAL
+USR0188,21,Male,Free,2024,28,EDM,South America,Germany,Mobile,SPOTIFY_GLOBAL
+USR0189,18,Female,Pro,2021,3,Indie,North America,UAE,Tablet,SPOTIFY_GLOBAL
+USR0190,24,Female,Pro,2021,39,EDM,North America,UAE,Desktop,SPOTIFY_GLOBAL
+USR0191,31,Male,Pro,2025,2,Rock,North America,Germany,Tablet,SPOTIFY_GLOBAL
+USR0192,16,Male,Pro,2025,35,Indie,Europe,USA,Mobile,SPOTIFY_GLOBAL
+USR0193,37,Male,Pro,2026,17,EDM,Asia,India,Desktop,SPOTIFY_GLOBAL
+USR0194,40,Female,Free,2023,17,EDM,South America,Canada,Mobile,SPOTIFY_GLOBAL
+USR0195,43,Male,Pro,2023,24,EDM,Europe,UK,Mobile,SPOTIFY_GLOBAL
+USR0196,30,Male,Free,2020,39,Pop,North America,UK,Desktop,SPOTIFY_GLOBAL
+USR0197,37,Male,Pro,2026,18,Classical,Europe,USA,Mobile,SPOTIFY_GLOBAL
+USR0198,43,Male,Pro,2021,9,Rock,South America,India,Desktop,SPOTIFY_GLOBAL
+USR0199,41,Female,Free,2020,2,Rock,Middle East,Germany,Tablet,SPOTIFY_GLOBAL
+USR0200,31,Female,Free,2024,20,Classical,South America,Canada,Mobile,SPOTIFY_GLOBAL
+USR0201,28,Male,Pro,2023,1,Pop,Asia,Germany,Mobile,SPOTIFY_GLOBAL
+USR0202,34,Female,Pro,2025,6,EDM,Asia,Australia,Mobile,SPOTIFY_GLOBAL
+USR0203,31,Female,Free,2021,35,Indie,Asia,Germany,Tablet,SPOTIFY_GLOBAL
+USR0204,21,Male,Pro,2021,32,Classical,Asia,Germany,Desktop,SPOTIFY_GLOBAL
+USR0205,20,Female,Pro,2024,17,Hip-Hop,Middle East,Canada,Tablet,SPOTIFY_GLOBAL
+USR0206,45,Female,Pro,2026,7,Classical,Middle East,UK,Mobile,SPOTIFY_GLOBAL
+USR0207,34,Male,Pro,2022,37,Rock,North America,Australia,Desktop,SPOTIFY_GLOBAL
+USR0208,33,Male,Pro,2024,8,Classical,Middle East,USA,Desktop,SPOTIFY_GLOBAL
+USR0209,43,Male,Pro,2021,6,Hip-Hop,Asia,UK,Mobile,SPOTIFY_GLOBAL
+USR0210,41,Male,Free,2024,31,EDM,Europe,Canada,Mobile,SPOTIFY_GLOBAL
+USR0211,25,Male,Pro,2022,1,Hip-Hop,South America,India,Desktop,SPOTIFY_GLOBAL
+USR0212,22,Male,Pro,2025,31,Pop,North America,UAE,Mobile,SPOTIFY_GLOBAL
+USR0213,41,Male,Free,2023,1,Classical,Asia,USA,Mobile,SPOTIFY_GLOBAL
+USR0214,25,Male,Free,2025,3,Rock,Asia,Australia,Tablet,SPOTIFY_GLOBAL
+USR0215,30,Male,Free,2021,9,Pop,Middle East,Germany,Mobile,SPOTIFY_GLOBAL
+USR0216,26,Male,Free,2024,11,Pop,Europe,UK,Desktop,SPOTIFY_GLOBAL
+USR0217,45,Male,Free,2024,29,Indie,Middle East,USA,Desktop,SPOTIFY_GLOBAL
+USR0218,43,Male,Free,2023,2,Pop,North America,India,Mobile,SPOTIFY_GLOBAL
+USR0219,23,Male,Pro,2022,12,Rock,Middle East,Australia,Tablet,SPOTIFY_GLOBAL
+USR0220,25,Male,Pro,2025,7,EDM,North America,USA,Tablet,SPOTIFY_GLOBAL
+USR0221,21,Female,Free,2025,24,Indie,Europe,USA,Mobile,SPOTIFY_GLOBAL
+USR0222,34,Female,Free,2020,36,EDM,Asia,Germany,Tablet,SPOTIFY_GLOBAL
+USR0223,32,Female,Pro,2021,30,EDM,Europe,Canada,Mobile,SPOTIFY_GLOBAL
+USR0224,29,Male,Pro,2025,11,Hip-Hop,North America,USA,Mobile,SPOTIFY_GLOBAL
+USR0225,27,Male,Free,2020,18,Pop,Middle East,Canada,Tablet,SPOTIFY_GLOBAL
+USR0226,23,Female,Free,2024,36,EDM,Middle East,India,Desktop,SPOTIFY_GLOBAL
+USR0227,26,Male,Pro,2025,28,EDM,North America,Australia,Tablet,SPOTIFY_GLOBAL
+USR0228,24,Male,Pro,2022,18,Pop,Middle East,Canada,Desktop,SPOTIFY_GLOBAL
+USR0229,44,Female,Free,2021,30,EDM,South America,Germany,Mobile,SPOTIFY_GLOBAL
+USR0230,22,Female,Free,2022,9,Rock,North America,UK,Tablet,SPOTIFY_GLOBAL
+USR0231,20,Female,Free,2020,26,Indie,South America,Australia,Mobile,SPOTIFY_GLOBAL
+USR0232,24,Male,Pro,2021,23,EDM,South America,UK,Tablet,SPOTIFY_GLOBAL
+USR0233,16,Male,Pro,2021,18,Pop,South America,Canada,Desktop,SPOTIFY_GLOBAL
+USR0234,42,Male,Free,2025,2,Rock,North America,Australia,Mobile,SPOTIFY_GLOBAL
+USR0235,45,Female,Pro,2022,38,Indie,Europe,UAE,Desktop,SPOTIFY_GLOBAL
+USR0236,24,Male,Pro,2022,26,EDM,Asia,India,Mobile,SPOTIFY_GLOBAL
+USR0237,34,Male,Free,2020,34,Hip-Hop,North America,Canada,Mobile,SPOTIFY_GLOBAL
+USR0238,34,Female,Free,2026,33,Rock,North America,UK,Tablet,SPOTIFY_GLOBAL
+USR0239,33,Female,Free,2026,10,Rock,South America,Canada,Tablet,SPOTIFY_GLOBAL
+USR0240,26,Male,Free,2023,27,Hip-Hop,Europe,Canada,Desktop,SPOTIFY_GLOBAL
+USR0241,25,Female,Pro,2020,17,Pop,South America,Canada,Desktop,SPOTIFY_GLOBAL
+USR0242,34,Female,Free,2022,14,Classical,South America,Canada,Tablet,SPOTIFY_GLOBAL
+USR0243,28,Male,Pro,2025,14,Hip-Hop,South America,USA,Desktop,SPOTIFY_GLOBAL
+USR0244,42,Male,Free,2021,11,EDM,Asia,Germany,Desktop,SPOTIFY_GLOBAL
+USR0245,31,Female,Pro,2020,7,EDM,South America,USA,Tablet,SPOTIFY_GLOBAL
+USR0246,38,Male,Pro,2022,2,Classical,Middle East,India,Mobile,SPOTIFY_GLOBAL
+USR0247,25,Female,Free,2023,33,Pop,Middle East,UK,Mobile,SPOTIFY_GLOBAL
+USR0248,30,Female,Free,2020,3,EDM,South America,Australia,Desktop,SPOTIFY_GLOBAL
+USR0249,45,Female,Free,2022,15,Rock,Asia,Germany,Desktop,SPOTIFY_GLOBAL
+USR0250,29,Female,Free,2022,11,EDM,North America,Germany,Desktop,SPOTIFY_GLOBAL
+USR0251,29,Female,Pro,2023,32,Indie,Middle East,USA,Desktop,SPOTIFY_GLOBAL
+USR0252,32,Male,Pro,2025,37,Hip-Hop,North America,UK,Mobile,SPOTIFY_GLOBAL
+USR0253,27,Male,Pro,2026,31,EDM,South America,Australia,Tablet,SPOTIFY_GLOBAL
+USR0254,45,Female,Free,2022,12,Classical,Middle East,USA,Desktop,SPOTIFY_GLOBAL
+USR0255,20,Male,Pro,2023,16,Indie,South America,USA,Tablet,SPOTIFY_GLOBAL
+USR0256,28,Female,Pro,2020,30,Hip-Hop,Asia,Australia,Desktop,SPOTIFY_GLOBAL
+USR0257,28,Female,Free,2026,16,Indie,Asia,Canada,Tablet,SPOTIFY_GLOBAL
+USR0258,21,Male,Pro,2023,25,EDM,Europe,Australia,Desktop,SPOTIFY_GLOBAL
+USR0259,23,Male,Pro,2022,39,Pop,Middle East,Australia,Tablet,SPOTIFY_GLOBAL
+USR0260,29,Female,Pro,2025,33,EDM,Europe,Australia,Desktop,SPOTIFY_GLOBAL
+USR0261,25,Female,Free,2025,36,Hip-Hop,Middle East,Canada,Mobile,SPOTIFY_GLOBAL
+USR0262,28,Female,Pro,2023,30,Rock,Europe,Germany,Mobile,SPOTIFY_GLOBAL
+USR0263,16,Female,Pro,2021,24,Pop,Asia,UAE,Desktop,SPOTIFY_GLOBAL
+USR0264,43,Male,Free,2020,19,Classical,Europe,Australia,Desktop,SPOTIFY_GLOBAL
+USR0265,38,Female,Free,2026,29,Hip-Hop,Middle East,Germany,Tablet,SPOTIFY_GLOBAL
+USR0266,44,Male,Pro,2025,18,Hip-Hop,Middle East,Australia,Desktop,SPOTIFY_GLOBAL
+USR0267,43,Male,Free,2024,26,Hip-Hop,Europe,India,Desktop,SPOTIFY_GLOBAL
+USR0268,42,Male,Pro,2021,6,Rock,Asia,Australia,Tablet,SPOTIFY_GLOBAL
+USR0269,33,Male,Pro,2020,29,EDM,Middle East,Canada,Desktop,SPOTIFY_GLOBAL
+USR0270,43,Female,Free,2023,6,Classical,Europe,India,Mobile,SPOTIFY_GLOBAL
+USR0271,29,Female,Pro,2024,8,Pop,South America,Canada,Desktop,SPOTIFY_GLOBAL
+USR0272,18,Female,Pro,2026,17,Classical,Middle East,Germany,Mobile,SPOTIFY_GLOBAL
+USR0273,39,Female,Free,2022,33,Indie,North America,India,Tablet,SPOTIFY_GLOBAL
+USR0274,23,Female,Pro,2022,23,Hip-Hop,Europe,USA,Mobile,SPOTIFY_GLOBAL
+USR0275,45,Male,Free,2021,12,Hip-Hop,Asia,Canada,Tablet,SPOTIFY_GLOBAL
+USR0276,25,Male,Free,2024,22,Pop,Middle East,Germany,Tablet,SPOTIFY_GLOBAL
+USR0277,21,Male,Free,2025,19,Classical,North America,UK,Desktop,SPOTIFY_GLOBAL
+USR0278,22,Female,Free,2021,18,Rock,South America,Germany,Desktop,SPOTIFY_GLOBAL
+USR0279,38,Male,Pro,2025,32,EDM,Asia,Germany,Desktop,SPOTIFY_GLOBAL
+USR0280,28,Male,Pro,2021,37,Pop,Middle East,UAE,Desktop,SPOTIFY_GLOBAL
+USR0281,33,Male,Free,2024,33,Hip-Hop,South America,UAE,Desktop,SPOTIFY_GLOBAL
+USR0282,20,Male,Free,2024,4,Pop,Middle East,USA,Tablet,SPOTIFY_GLOBAL
+USR0283,27,Male,Pro,2020,12,Indie,South America,Canada,Mobile,SPOTIFY_GLOBAL
+USR0284,17,Male,Free,2022,15,Pop,Europe,Canada,Desktop,SPOTIFY_GLOBAL
+USR0285,41,Female,Free,2020,9,Pop,Europe,India,Desktop,SPOTIFY_GLOBAL
+USR0286,30,Male,Pro,2022,29,Pop,Middle East,UAE,Mobile,SPOTIFY_GLOBAL
+USR0287,31,Male,Free,2025,29,Pop,South America,Germany,Mobile,SPOTIFY_GLOBAL
+USR0288,27,Female,Pro,2024,2,Classical,South America,Germany,Mobile,SPOTIFY_GLOBAL
+USR0289,30,Male,Pro,2026,40,Indie,Asia,Australia,Tablet,SPOTIFY_GLOBAL
+USR0290,29,Male,Free,2020,11,EDM,Asia,UK,Mobile,SPOTIFY_GLOBAL
+USR0291,41,Male,Free,2026,34,EDM,South America,Australia,Tablet,SPOTIFY_GLOBAL
+USR0292,27,Female,Pro,2026,32,Hip-Hop,Europe,India,Desktop,SPOTIFY_GLOBAL
+USR0293,38,Male,Free,2025,29,Hip-Hop,North America,USA,Desktop,SPOTIFY_GLOBAL
+USR0294,44,Male,Pro,2021,21,Hip-Hop,South America,USA,Desktop,SPOTIFY_GLOBAL
+USR0295,21,Female,Free,2021,37,Classical,North America,UAE,Mobile,SPOTIFY_GLOBAL
+USR0296,44,Female,Free,2020,4,Pop,Europe,USA,Mobile,SPOTIFY_GLOBAL
+USR0297,22,Female,Pro,2020,3,Classical,Asia,Australia,Mobile,SPOTIFY_GLOBAL
+USR0298,18,Male,Free,2023,30,EDM,Asia,USA,Tablet,SPOTIFY_GLOBAL
+USR0299,43,Female,Free,2020,21,Indie,Asia,Germany,Desktop,SPOTIFY_GLOBAL
+USR0300,35,Male,Pro,2026,4,Hip-Hop,Europe,Germany,Desktop,SPOTIFY_GLOBAL
+USR0301,22,Male,Free,2021,20,Classical,Asia,Germany,Mobile,SPOTIFY_GLOBAL
+USR0302,37,Male,Free,2020,14,EDM,South America,Canada,Desktop,SPOTIFY_GLOBAL
+USR0303,40,Female,Pro,2026,28,EDM,Asia,India,Desktop,SPOTIFY_GLOBAL
+USR0304,21,Male,Free,2020,18,Indie,Europe,Germany,Tablet,SPOTIFY_GLOBAL
+USR0305,32,Male,Free,2025,34,Rock,Europe,USA,Desktop,SPOTIFY_GLOBAL
+USR0306,34,Female,Free,2021,9,Classical,Asia,Australia,Desktop,SPOTIFY_GLOBAL
+USR0307,38,Female,Pro,2021,16,Hip-Hop,North America,UK,Tablet,SPOTIFY_GLOBAL
+USR0308,29,Female,Free,2020,8,Pop,North America,Australia,Tablet,SPOTIFY_GLOBAL
+USR0309,42,Female,Pro,2020,6,Rock,South America,UK,Tablet,SPOTIFY_GLOBAL
+USR0310,36,Female,Free,2024,14,Classical,North America,Australia,Tablet,SPOTIFY_GLOBAL
+USR0311,26,Male,Pro,2026,18,Rock,Asia,Germany,Mobile,SPOTIFY_GLOBAL
+USR0312,24,Female,Pro,2026,38,Rock,North America,UAE,Tablet,SPOTIFY_GLOBAL
+USR0313,45,Female,Free,2025,32,Hip-Hop,North America,Canada,Desktop,SPOTIFY_GLOBAL
+USR0314,22,Female,Pro,2022,23,Classical,Asia,India,Tablet,SPOTIFY_GLOBAL
+USR0315,17,Male,Free,2026,28,Classical,Europe,UAE,Tablet,SPOTIFY_GLOBAL
+USR0316,27,Female,Free,2023,16,Pop,Middle East,USA,Mobile,SPOTIFY_GLOBAL
+USR0317,45,Female,Free,2022,11,Classical,North America,USA,Mobile,SPOTIFY_GLOBAL
+USR0318,19,Male,Free,2020,11,Indie,Asia,India,Desktop,SPOTIFY_GLOBAL
+USR0319,32,Male,Pro,2021,21,Rock,Middle East,Canada,Tablet,SPOTIFY_GLOBAL
+USR0320,19,Female,Free,2022,2,Indie,South America,Australia,Tablet,SPOTIFY_GLOBAL
+USR0321,26,Male,Free,2024,33,Rock,Europe,Germany,Tablet,SPOTIFY_GLOBAL
+USR0322,19,Male,Pro,2025,24,Hip-Hop,Europe,Germany,Mobile,SPOTIFY_GLOBAL
+USR0323,22,Male,Pro,2020,34,Hip-Hop,North America,UAE,Tablet,SPOTIFY_GLOBAL
+USR0324,23,Male,Pro,2026,22,Pop,Asia,Canada,Tablet,SPOTIFY_GLOBAL
+USR0325,32,Female,Free,2023,12,Indie,Middle East,Australia,Tablet,SPOTIFY_GLOBAL
+USR0326,32,Male,Pro,2020,7,Rock,South America,USA,Mobile,SPOTIFY_GLOBAL
+USR0327,23,Male,Free,2025,28,EDM,Asia,India,Desktop,SPOTIFY_GLOBAL
+USR0328,16,Female,Pro,2020,10,Indie,South America,USA,Tablet,SPOTIFY_GLOBAL
+USR0329,23,Female,Pro,2026,33,Rock,Middle East,UAE,Mobile,SPOTIFY_GLOBAL
+USR0330,40,Female,Pro,2022,18,Indie,Asia,Germany,Tablet,SPOTIFY_GLOBAL
+USR0331,41,Male,Free,2022,3,Hip-Hop,Asia,Germany,Desktop,SPOTIFY_GLOBAL
+USR0332,40,Male,Pro,2023,31,Rock,Europe,Canada,Tablet,SPOTIFY_GLOBAL
+USR0333,44,Male,Pro,2020,33,Classical,Middle East,UAE,Tablet,SPOTIFY_GLOBAL
+USR0334,24,Male,Pro,2020,20,Hip-Hop,North America,Australia,Mobile,SPOTIFY_GLOBAL
+USR0335,25,Male,Free,2022,9,EDM,South America,UK,Desktop,SPOTIFY_GLOBAL
+USR0336,43,Male,Free,2021,38,Indie,Europe,India,Tablet,SPOTIFY_GLOBAL
+USR0337,27,Male,Free,2022,32,Pop,Europe,Canada,Desktop,SPOTIFY_GLOBAL
+USR0338,27,Male,Free,2024,28,Hip-Hop,Europe,UK,Tablet,SPOTIFY_GLOBAL
+USR0339,35,Female,Free,2022,7,Indie,Asia,India,Tablet,SPOTIFY_GLOBAL
+USR0340,35,Female,Pro,2023,7,Classical,North America,Australia,Tablet,SPOTIFY_GLOBAL
+USR0341,36,Female,Pro,2026,14,Classical,South America,Australia,Mobile,SPOTIFY_GLOBAL
+USR0342,16,Female,Pro,2022,27,EDM,North America,UAE,Tablet,SPOTIFY_GLOBAL
+USR0343,28,Female,Free,2026,28,Rock,Middle East,Australia,Tablet,SPOTIFY_GLOBAL
+USR0344,40,Male,Free,2020,34,EDM,North America,UAE,Mobile,SPOTIFY_GLOBAL
+USR0345,30,Male,Free,2020,40,Hip-Hop,North America,USA,Mobile,SPOTIFY_GLOBAL
+USR0346,33,Female,Free,2026,15,Classical,South America,USA,Desktop,SPOTIFY_GLOBAL
+USR0347,36,Female,Free,2022,34,Rock,Asia,Canada,Mobile,SPOTIFY_GLOBAL
+USR0348,45,Male,Pro,2026,21,Hip-Hop,Europe,Australia,Desktop,SPOTIFY_GLOBAL
+USR0349,31,Male,Pro,2020,11,Rock,North America,UK,Tablet,SPOTIFY_GLOBAL
+USR0350,39,Female,Free,2025,37,Rock,North America,Australia,Tablet,SPOTIFY_GLOBAL
+USR0351,25,Male,Free,2025,5,Indie,South America,Canada,Desktop,SPOTIFY_GLOBAL
+USR0352,26,Female,Free,2024,1,Classical,Asia,USA,Tablet,SPOTIFY_GLOBAL
+USR0353,23,Male,Pro,2025,40,Indie,North America,Australia,Desktop,SPOTIFY_GLOBAL
+USR0354,38,Female,Free,2024,25,Classical,Middle East,UAE,Tablet,SPOTIFY_GLOBAL
+USR0355,28,Male,Free,2021,4,Pop,Asia,Australia,Tablet,SPOTIFY_GLOBAL
+USR0356,36,Female,Pro,2026,39,Rock,South America,Australia,Mobile,SPOTIFY_GLOBAL
+USR0357,30,Female,Free,2020,3,EDM,Middle East,Germany,Desktop,SPOTIFY_GLOBAL
+USR0358,38,Female,Free,2025,19,Indie,Middle East,UAE,Mobile,SPOTIFY_GLOBAL
+USR0359,40,Male,Pro,2024,18,Hip-Hop,Middle East,India,Desktop,SPOTIFY_GLOBAL
+USR0360,44,Male,Free,2024,10,Classical,Europe,Canada,Desktop,SPOTIFY_GLOBAL
+USR0361,35,Male,Free,2020,19,Indie,North America,India,Mobile,SPOTIFY_GLOBAL
+USR0362,42,Female,Pro,2024,8,Hip-Hop,South America,Canada,Desktop,SPOTIFY_GLOBAL
+USR0363,22,Male,Pro,2022,2,Classical,South America,Australia,Tablet,SPOTIFY_GLOBAL
+USR0364,17,Male,Pro,2020,14,Indie,Asia,India,Desktop,SPOTIFY_GLOBAL
+USR0365,41,Male,Free,2026,25,Classical,Middle East,Canada,Desktop,SPOTIFY_GLOBAL
+USR0366,32,Male,Free,2021,1,Hip-Hop,South America,Australia,Desktop,SPOTIFY_GLOBAL
+USR0367,40,Male,Pro,2021,21,Rock,North America,UK,Mobile,SPOTIFY_GLOBAL
+USR0368,21,Male,Pro,2021,34,Classical,Middle East,UAE,Mobile,SPOTIFY_GLOBAL
+USR0369,26,Male,Free,2022,27,Classical,Asia,USA,Tablet,SPOTIFY_GLOBAL
+USR0370,25,Male,Pro,2022,40,Rock,North America,Canada,Tablet,SPOTIFY_GLOBAL
+USR0371,25,Male,Free,2021,4,Rock,Asia,Germany,Desktop,SPOTIFY_GLOBAL
+USR0372,41,Male,Free,2024,20,Indie,Middle East,India,Desktop,SPOTIFY_GLOBAL
+USR0373,23,Female,Free,2024,14,Hip-Hop,North America,UK,Mobile,SPOTIFY_GLOBAL
+USR0374,32,Female,Free,2025,8,Classical,North America,Canada,Mobile,SPOTIFY_GLOBAL
+USR0375,16,Male,Free,2022,34,EDM,Europe,Canada,Desktop,SPOTIFY_GLOBAL
+USR0376,25,Female,Pro,2021,1,EDM,Middle East,USA,Mobile,SPOTIFY_GLOBAL
+USR0377,31,Female,Pro,2021,40,Rock,North America,UK,Desktop,SPOTIFY_GLOBAL
+USR0378,42,Male,Free,2022,22,EDM,Middle East,Canada,Desktop,SPOTIFY_GLOBAL
+USR0379,26,Male,Pro,2022,30,EDM,Europe,Germany,Tablet,SPOTIFY_GLOBAL
+USR0380,17,Male,Free,2026,26,Pop,South America,India,Desktop,SPOTIFY_GLOBAL
+USR0381,36,Female,Free,2022,9,Rock,Europe,USA,Desktop,SPOTIFY_GLOBAL
+USR0382,45,Male,Free,2025,36,Pop,South America,Canada,Tablet,SPOTIFY_GLOBAL
+USR0383,44,Male,Free,2026,31,Rock,Europe,UAE,Desktop,SPOTIFY_GLOBAL
+USR0384,23,Female,Free,2025,16,Pop,North America,Australia,Desktop,SPOTIFY_GLOBAL
+USR0385,26,Male,Pro,2026,29,EDM,South America,UK,Desktop,SPOTIFY_GLOBAL
+USR0386,23,Female,Free,2021,39,Pop,North America,India,Desktop,SPOTIFY_GLOBAL
+USR0387,20,Female,Pro,2021,22,Classical,Europe,UK,Mobile,SPOTIFY_GLOBAL
+USR0388,41,Female,Free,2025,23,EDM,North America,Germany,Desktop,SPOTIFY_GLOBAL
+USR0389,26,Male,Free,2025,1,Indie,Europe,Canada,Mobile,SPOTIFY_GLOBAL
+USR0390,32,Female,Pro,2024,15,Hip-Hop,Europe,India,Mobile,SPOTIFY_GLOBAL
+USR0391,45,Female,Free,2025,29,Pop,Asia,Canada,Tablet,SPOTIFY_GLOBAL
+USR0392,37,Female,Free,2025,5,Hip-Hop,Asia,UAE,Mobile,SPOTIFY_GLOBAL
+USR0393,17,Female,Free,2020,36,Classical,Asia,Australia,Mobile,SPOTIFY_GLOBAL
+USR0394,27,Male,Pro,2020,24,EDM,North America,India,Desktop,SPOTIFY_GLOBAL
+USR0395,16,Female,Free,2026,10,Hip-Hop,Europe,Germany,Mobile,SPOTIFY_GLOBAL
+USR0396,19,Male,Pro,2021,24,Classical,Asia,Australia,Tablet,SPOTIFY_GLOBAL
+USR0397,34,Male,Free,2023,35,Pop,North America,UAE,Mobile,SPOTIFY_GLOBAL
+USR0398,22,Female,Pro,2024,35,Rock,Europe,Australia,Desktop,SPOTIFY_GLOBAL
+USR0399,33,Female,Pro,2023,25,Pop,Middle East,Australia,Desktop,SPOTIFY_GLOBAL
+USR0400,33,Female,Free,2021,7,Indie,Europe,Australia,Mobile,SPOTIFY_GLOBAL
+USR0401,21,Female,Free,2021,34,Classical,Middle East,Germany,Desktop,SPOTIFY_GLOBAL
+USR0402,40,Female,Free,2023,21,Classical,North America,UAE,Tablet,SPOTIFY_GLOBAL
+USR0403,27,Female,Pro,2023,27,Indie,North America,Germany,Desktop,SPOTIFY_GLOBAL
+USR0404,38,Male,Pro,2021,25,Rock,Asia,Germany,Mobile,SPOTIFY_GLOBAL
+USR0405,30,Male,Free,2021,37,Indie,South America,USA,Mobile,SPOTIFY_GLOBAL
+USR0406,25,Male,Free,2022,10,Pop,North America,Germany,Tablet,SPOTIFY_GLOBAL
+USR0407,30,Female,Pro,2020,26,EDM,South America,Canada,Mobile,SPOTIFY_GLOBAL
+USR0408,32,Male,Free,2020,31,Rock,South America,Australia,Desktop,SPOTIFY_GLOBAL
+USR0409,21,Female,Free,2026,30,Hip-Hop,South America,Germany,Mobile,SPOTIFY_GLOBAL
+USR0410,19,Male,Free,2020,34,Hip-Hop,Middle East,Australia,Mobile,SPOTIFY_GLOBAL
+USR0411,24,Male,Free,2021,10,Hip-Hop,Asia,UK,Mobile,SPOTIFY_GLOBAL
+USR0412,16,Male,Pro,2025,13,Hip-Hop,North America,UK,Desktop,SPOTIFY_GLOBAL
+USR0413,35,Female,Free,2022,40,Indie,Asia,Canada,Desktop,SPOTIFY_GLOBAL
+USR0414,35,Male,Pro,2020,4,Indie,North America,UK,Desktop,SPOTIFY_GLOBAL
+USR0415,41,Male,Pro,2023,11,EDM,Middle East,India,Mobile,SPOTIFY_GLOBAL
+USR0416,44,Female,Free,2022,11,Indie,North America,Germany,Desktop,SPOTIFY_GLOBAL
+USR0417,38,Female,Free,2025,6,Indie,North America,UK,Mobile,SPOTIFY_GLOBAL
+USR0418,41,Male,Pro,2025,30,Pop,Middle East,Australia,Mobile,SPOTIFY_GLOBAL
+USR0419,21,Female,Free,2024,26,Pop,South America,Canada,Mobile,SPOTIFY_GLOBAL
+USR0420,45,Male,Pro,2023,29,Pop,North America,Australia,Desktop,SPOTIFY_GLOBAL
+USR0421,23,Female,Pro,2026,40,EDM,Middle East,USA,Tablet,SPOTIFY_GLOBAL
+USR0422,24,Female,Free,2024,12,Hip-Hop,North America,India,Tablet,SPOTIFY_GLOBAL
+USR0423,22,Male,Pro,2021,19,EDM,North America,USA,Mobile,SPOTIFY_GLOBAL
+USR0424,44,Female,Free,2026,10,Hip-Hop,South America,UAE,Tablet,SPOTIFY_GLOBAL
+USR0425,28,Female,Pro,2026,28,Indie,North America,Canada,Desktop,SPOTIFY_GLOBAL
+USR0426,22,Male,Free,2026,34,Indie,Europe,UAE,Desktop,SPOTIFY_GLOBAL
+USR0427,42,Female,Pro,2021,12,Hip-Hop,South America,UAE,Desktop,SPOTIFY_GLOBAL
+USR0428,32,Female,Pro,2022,26,EDM,Middle East,India,Desktop,SPOTIFY_GLOBAL
+USR0429,21,Female,Pro,2025,15,Indie,Asia,Australia,Desktop,SPOTIFY_GLOBAL
+USR0430,34,Male,Pro,2021,13,Pop,South America,UAE,Desktop,SPOTIFY_GLOBAL
+USR0431,38,Male,Pro,2024,25,Indie,Europe,Australia,Mobile,SPOTIFY_GLOBAL
+USR0432,21,Female,Free,2022,22,Indie,South America,Canada,Mobile,SPOTIFY_GLOBAL
+USR0433,26,Female,Pro,2024,29,Rock,Middle East,UK,Mobile,SPOTIFY_GLOBAL
+USR0434,16,Female,Free,2022,40,EDM,South America,USA,Mobile,SPOTIFY_GLOBAL
+USR0435,32,Male,Free,2022,35,Hip-Hop,North America,Germany,Mobile,SPOTIFY_GLOBAL
+USR0436,45,Male,Free,2024,5,Pop,North America,Australia,Tablet,SPOTIFY_GLOBAL
+USR0437,17,Male,Free,2020,28,Rock,North America,UAE,Tablet,SPOTIFY_GLOBAL
+USR0438,29,Male,Free,2022,23,Hip-Hop,North America,UAE,Mobile,SPOTIFY_GLOBAL
+USR0439,35,Female,Pro,2025,6,Classical,Europe,Canada,Tablet,SPOTIFY_GLOBAL
+USR0440,43,Female,Free,2023,15,EDM,South America,Germany,Mobile,SPOTIFY_GLOBAL
+USR0441,40,Female,Pro,2022,17,Rock,South America,India,Mobile,SPOTIFY_GLOBAL
+USR0442,37,Male,Free,2022,39,Classical,Middle East,Australia,Mobile,SPOTIFY_GLOBAL
+USR0443,41,Female,Free,2021,25,Classical,South America,Australia,Tablet,SPOTIFY_GLOBAL
+USR0444,18,Male,Free,2021,2,Indie,Asia,Germany,Tablet,SPOTIFY_GLOBAL
+USR0445,22,Female,Pro,2026,17,Hip-Hop,Europe,Germany,Desktop,SPOTIFY_GLOBAL
+USR0446,36,Male,Pro,2026,9,Indie,North America,UK,Mobile,SPOTIFY_GLOBAL
+USR0447,30,Male,Pro,2021,33,Pop,South America,UK,Desktop,SPOTIFY_GLOBAL
+USR0448,39,Male,Pro,2023,32,Rock,South America,Germany,Mobile,SPOTIFY_GLOBAL
+USR0449,30,Female,Free,2025,12,Indie,Asia,UK,Mobile,SPOTIFY_GLOBAL
+USR0450,43,Male,Pro,2023,28,Hip-Hop,Middle East,Australia,Mobile,SPOTIFY_GLOBAL
+USR0451,22,Female,Free,2022,18,Indie,North America,Germany,Tablet,SPOTIFY_GLOBAL
+USR0452,34,Male,Pro,2020,4,Rock,South America,UAE,Mobile,SPOTIFY_GLOBAL
+USR0453,40,Female,Free,2021,26,Hip-Hop,Europe,India,Desktop,SPOTIFY_GLOBAL
+USR0454,30,Male,Free,2026,5,Indie,Asia,UAE,Mobile,SPOTIFY_GLOBAL
+USR0455,24,Female,Free,2026,12,Rock,Europe,Australia,Desktop,SPOTIFY_GLOBAL
+USR0456,41,Female,Free,2024,27,Pop,Europe,USA,Tablet,SPOTIFY_GLOBAL
+USR0457,35,Male,Pro,2022,8,Classical,South America,USA,Tablet,SPOTIFY_GLOBAL
+USR0458,25,Male,Pro,2023,20,Indie,Asia,UK,Mobile,SPOTIFY_GLOBAL
+USR0459,16,Male,Free,2024,11,Rock,Asia,USA,Tablet,SPOTIFY_GLOBAL
+USR0460,27,Male,Pro,2022,37,EDM,Middle East,Germany,Tablet,SPOTIFY_GLOBAL
+USR0461,32,Male,Pro,2023,34,Hip-Hop,Asia,UAE,Tablet,SPOTIFY_GLOBAL
+USR0462,39,Female,Free,2024,31,Classical,North America,Germany,Tablet,SPOTIFY_GLOBAL
+USR0463,40,Female,Free,2022,32,Indie,Asia,USA,Tablet,SPOTIFY_GLOBAL
+USR0464,41,Male,Free,2020,32,Hip-Hop,Middle East,UK,Tablet,SPOTIFY_GLOBAL
+USR0465,34,Female,Free,2026,38,Hip-Hop,Middle East,Germany,Tablet,SPOTIFY_GLOBAL
+USR0466,18,Female,Pro,2024,16,Classical,Asia,Canada,Tablet,SPOTIFY_GLOBAL
+USR0467,39,Male,Free,2025,13,Pop,South America,Germany,Desktop,SPOTIFY_GLOBAL
+USR0468,22,Male,Pro,2021,17,Pop,Asia,UAE,Desktop,SPOTIFY_GLOBAL
+USR0469,35,Male,Free,2025,28,Indie,Middle East,Canada,Mobile,SPOTIFY_GLOBAL
+USR0470,31,Male,Free,2024,29,Indie,Middle East,Australia,Mobile,SPOTIFY_GLOBAL
+USR0471,26,Male,Pro,2023,16,Classical,Middle East,Canada,Tablet,SPOTIFY_GLOBAL
+USR0472,29,Male,Free,2023,3,EDM,North America,UK,Desktop,SPOTIFY_GLOBAL
+USR0473,39,Male,Pro,2026,9,Indie,Europe,Canada,Tablet,SPOTIFY_GLOBAL
+USR0474,26,Male,Pro,2021,23,Rock,Europe,UAE,Mobile,SPOTIFY_GLOBAL
+USR0475,34,Male,Pro,2025,37,EDM,Europe,India,Tablet,SPOTIFY_GLOBAL
+USR0476,18,Female,Free,2024,15,Hip-Hop,Europe,Australia,Tablet,SPOTIFY_GLOBAL
+USR0477,28,Female,Free,2020,14,EDM,North America,UAE,Mobile,SPOTIFY_GLOBAL
+USR0478,24,Male,Pro,2020,5,Indie,Europe,India,Mobile,SPOTIFY_GLOBAL
+USR0479,28,Female,Free,2020,9,Indie,South America,UAE,Desktop,SPOTIFY_GLOBAL
+USR0480,17,Female,Pro,2025,5,Hip-Hop,Europe,Canada,Mobile,SPOTIFY_GLOBAL
+USR0481,32,Female,Pro,2020,11,Pop,South America,UAE,Desktop,SPOTIFY_GLOBAL
+USR0482,36,Female,Free,2025,7,Pop,North America,UAE,Tablet,SPOTIFY_GLOBAL
+USR0483,33,Female,Pro,2024,4,Pop,Middle East,Canada,Desktop,SPOTIFY_GLOBAL
+USR0484,33,Male,Free,2020,1,Hip-Hop,Europe,India,Desktop,SPOTIFY_GLOBAL
+USR0485,17,Male,Pro,2025,15,Classical,South America,USA,Desktop,SPOTIFY_GLOBAL
+USR0486,28,Male,Free,2020,37,EDM,Europe,UK,Tablet,SPOTIFY_GLOBAL
+USR0487,20,Male,Free,2020,22,EDM,South America,Germany,Mobile,SPOTIFY_GLOBAL
+USR0488,36,Male,Free,2020,26,EDM,Middle East,Australia,Tablet,SPOTIFY_GLOBAL
+USR0489,31,Male,Free,2025,24,Pop,Europe,Australia,Desktop,SPOTIFY_GLOBAL
+USR0490,19,Male,Pro,2025,17,Classical,North America,UK,Tablet,SPOTIFY_GLOBAL
+USR0491,33,Female,Free,2023,7,Indie,North America,UK,Mobile,SPOTIFY_GLOBAL
+USR0492,36,Male,Free,2023,38,Rock,Middle East,Canada,Tablet,SPOTIFY_GLOBAL
+USR0493,34,Female,Free,2026,17,EDM,Middle East,Australia,Desktop,SPOTIFY_GLOBAL
+USR0494,42,Female,Pro,2024,39,Classical,Asia,Canada,Mobile,SPOTIFY_GLOBAL
+USR0495,23,Female,Pro,2020,8,Classical,Europe,USA,Tablet,SPOTIFY_GLOBAL
+USR0496,23,Male,Pro,2021,38,EDM,Europe,India,Mobile,SPOTIFY_GLOBAL
+USR0497,24,Male,Free,2020,37,Indie,Asia,Germany,Tablet,SPOTIFY_GLOBAL
+USR0498,32,Male,Free,2025,2,Indie,North America,Australia,Mobile,SPOTIFY_GLOBAL
+USR0499,20,Female,Free,2023,22,Classical,North America,UAE,Mobile,SPOTIFY_GLOBAL
+USR0500,25,Female,Free,2024,9,Rock,Middle East,Australia,Tablet,SPOTIFY_GLOBAL
+USR0501,26,Female,Free,2023,3,EDM,Middle East,UK,Desktop,SPOTIFY_GLOBAL
+USR0502,24,Male,Free,2022,34,Classical,South America,Australia,Mobile,SPOTIFY_GLOBAL
+USR0503,35,Male,Pro,2022,5,Hip-Hop,Middle East,Germany,Mobile,SPOTIFY_GLOBAL
+USR0504,39,Female,Free,2023,16,Indie,North America,USA,Mobile,SPOTIFY_GLOBAL
+USR0505,41,Male,Free,2023,36,Indie,Asia,Germany,Mobile,SPOTIFY_GLOBAL
+USR0506,24,Male,Pro,2025,24,Rock,Middle East,USA,Tablet,SPOTIFY_GLOBAL
+USR0507,18,Male,Pro,2026,4,Pop,Middle East,Canada,Mobile,SPOTIFY_GLOBAL
+USR0508,39,Male,Free,2023,26,EDM,Europe,India,Desktop,SPOTIFY_GLOBAL
+USR0509,18,Female,Free,2025,40,Rock,Asia,UK,Desktop,SPOTIFY_GLOBAL
+USR0510,22,Male,Free,2024,26,EDM,Asia,UAE,Tablet,SPOTIFY_GLOBAL
+USR0511,32,Female,Free,2026,39,EDM,Europe,Canada,Tablet,SPOTIFY_GLOBAL
+USR0512,20,Female,Pro,2023,25,Rock,South America,UAE,Desktop,SPOTIFY_GLOBAL
+USR0513,34,Male,Pro,2021,33,Indie,Middle East,Germany,Tablet,SPOTIFY_GLOBAL
+USR0514,39,Female,Pro,2020,2,Classical,Europe,Australia,Mobile,SPOTIFY_GLOBAL
+USR0515,27,Male,Pro,2024,36,Pop,South America,India,Desktop,SPOTIFY_GLOBAL
+USR0516,37,Male,Pro,2020,23,Pop,Middle East,Germany,Tablet,SPOTIFY_GLOBAL
+USR0517,36,Male,Free,2021,39,Hip-Hop,Europe,Canada,Tablet,SPOTIFY_GLOBAL
+USR0518,33,Female,Pro,2020,10,Classical,Europe,USA,Mobile,SPOTIFY_GLOBAL
+USR0519,37,Male,Pro,2023,28,Hip-Hop,Asia,Canada,Tablet,SPOTIFY_GLOBAL
+USR0520,32,Female,Pro,2026,6,Pop,South America,UK,Mobile,SPOTIFY_GLOBAL
+USR0521,31,Male,Pro,2025,36,Rock,Europe,UAE,Tablet,SPOTIFY_GLOBAL
+USR0522,22,Male,Pro,2022,3,EDM,North America,India,Desktop,SPOTIFY_GLOBAL
+USR0523,42,Male,Pro,2026,38,Classical,Middle East,India,Desktop,SPOTIFY_GLOBAL
+USR0524,37,Male,Pro,2025,25,Classical,Asia,Germany,Desktop,SPOTIFY_GLOBAL
+USR0525,36,Male,Free,2021,6,Rock,Europe,Australia,Mobile,SPOTIFY_GLOBAL
+USR0526,35,Female,Free,2026,15,EDM,Europe,USA,Desktop,SPOTIFY_GLOBAL
+USR0527,25,Female,Free,2022,8,Indie,North America,UK,Mobile,SPOTIFY_GLOBAL
+USR0528,41,Male,Free,2022,16,Rock,Asia,UAE,Tablet,SPOTIFY_GLOBAL
+USR0529,27,Female,Pro,2025,5,Indie,Asia,UK,Tablet,SPOTIFY_GLOBAL
+USR0530,17,Female,Pro,2023,15,Classical,Asia,UK,Desktop,SPOTIFY_GLOBAL
+USR0531,36,Female,Pro,2023,26,Classical,North America,UK,Desktop,SPOTIFY_GLOBAL
+USR0532,24,Female,Free,2026,5,Pop,Middle East,UK,Desktop,SPOTIFY_GLOBAL
+USR0533,31,Male,Pro,2021,9,Pop,Middle East,Germany,Mobile,SPOTIFY_GLOBAL
+USR0534,23,Male,Pro,2025,14,Rock,Middle East,USA,Tablet,SPOTIFY_GLOBAL
+USR0535,30,Male,Pro,2021,6,EDM,Middle East,Germany,Desktop,SPOTIFY_GLOBAL
+USR0536,29,Female,Pro,2023,2,EDM,North America,India,Tablet,SPOTIFY_GLOBAL
+USR0537,37,Male,Free,2025,11,Classical,North America,UAE,Tablet,SPOTIFY_GLOBAL
+USR0538,32,Male,Free,2021,17,Indie,Europe,USA,Desktop,SPOTIFY_GLOBAL
+USR0539,31,Female,Pro,2020,39,Hip-Hop,Middle East,UAE,Desktop,SPOTIFY_GLOBAL
+USR0540,34,Male,Free,2026,38,Hip-Hop,Europe,Canada,Mobile,SPOTIFY_GLOBAL
+USR0541,39,Male,Free,2021,17,Indie,Europe,USA,Tablet,SPOTIFY_GLOBAL
+USR0542,41,Male,Pro,2024,21,Rock,North America,UAE,Mobile,SPOTIFY_GLOBAL
+USR0543,34,Male,Free,2021,39,Indie,Europe,UK,Mobile,SPOTIFY_GLOBAL
+USR0544,45,Male,Pro,2022,7,Hip-Hop,Asia,Germany,Tablet,SPOTIFY_GLOBAL
+USR0545,29,Male,Pro,2020,10,EDM,North America,India,Desktop,SPOTIFY_GLOBAL
+USR0546,33,Female,Pro,2022,39,Pop,Europe,UAE,Tablet,SPOTIFY_GLOBAL
+USR0547,25,Male,Pro,2023,1,Classical,North America,Australia,Mobile,SPOTIFY_GLOBAL
+USR0548,42,Female,Pro,2022,3,Indie,South America,USA,Tablet,SPOTIFY_GLOBAL
+USR0549,19,Male,Free,2025,5,Classical,Middle East,UK,Tablet,SPOTIFY_GLOBAL
+USR0550,27,Male,Free,2023,3,Classical,Middle East,USA,Desktop,SPOTIFY_GLOBAL
+USR0551,45,Female,Free,2025,6,Classical,Europe,India,Tablet,SPOTIFY_GLOBAL
+USR0552,18,Female,Free,2020,11,Classical,North America,Germany,Mobile,SPOTIFY_GLOBAL
+USR0553,42,Male,Free,2022,39,Rock,Asia,India,Tablet,SPOTIFY_GLOBAL
+USR0554,41,Female,Free,2024,4,Classical,Europe,UK,Desktop,SPOTIFY_GLOBAL
+USR0555,27,Male,Free,2024,33,Pop,North America,UAE,Tablet,SPOTIFY_GLOBAL
+USR0556,24,Female,Pro,2021,23,Pop,Middle East,Canada,Desktop,SPOTIFY_GLOBAL
+USR0557,40,Male,Pro,2026,24,EDM,Asia,USA,Desktop,SPOTIFY_GLOBAL
+USR0558,30,Female,Free,2021,38,Hip-Hop,Middle East,India,Tablet,SPOTIFY_GLOBAL
+USR0559,25,Female,Free,2022,23,EDM,Europe,India,Mobile,SPOTIFY_GLOBAL
+USR0560,25,Female,Free,2024,5,Hip-Hop,South America,UAE,Mobile,SPOTIFY_GLOBAL
+USR0561,37,Male,Pro,2025,39,EDM,Middle East,UAE,Desktop,SPOTIFY_GLOBAL
+USR0562,17,Male,Free,2026,36,Hip-Hop,South America,Australia,Tablet,SPOTIFY_GLOBAL
+USR0563,35,Male,Pro,2026,33,Hip-Hop,Asia,UK,Tablet,SPOTIFY_GLOBAL
+USR0564,23,Female,Free,2023,14,Classical,South America,India,Mobile,SPOTIFY_GLOBAL
+USR0565,22,Female,Pro,2020,17,EDM,North America,Germany,Mobile,SPOTIFY_GLOBAL
+USR0566,32,Male,Free,2020,5,Classical,Europe,Canada,Mobile,SPOTIFY_GLOBAL
+USR0567,36,Female,Pro,2024,5,Classical,Asia,Germany,Mobile,SPOTIFY_GLOBAL
+USR0568,41,Female,Free,2022,10,Hip-Hop,North America,India,Desktop,SPOTIFY_GLOBAL
+USR0569,24,Male,Pro,2025,22,EDM,Middle East,India,Mobile,SPOTIFY_GLOBAL
+USR0570,17,Female,Free,2020,13,Classical,Asia,UAE,Mobile,SPOTIFY_GLOBAL
+USR0571,32,Male,Free,2022,7,Hip-Hop,North America,Canada,Tablet,SPOTIFY_GLOBAL
+USR0572,16,Male,Free,2023,1,EDM,Middle East,India,Tablet,SPOTIFY_GLOBAL
+USR0573,28,Female,Free,2024,33,Rock,Europe,Germany,Tablet,SPOTIFY_GLOBAL
+USR0574,36,Male,Free,2025,39,Rock,Middle East,Canada,Mobile,SPOTIFY_GLOBAL
+USR0575,31,Male,Pro,2024,3,Rock,North America,UAE,Mobile,SPOTIFY_GLOBAL
+USR0576,17,Female,Free,2025,11,Hip-Hop,Europe,Australia,Mobile,SPOTIFY_GLOBAL
+USR0577,32,Male,Free,2023,16,Rock,North America,USA,Mobile,SPOTIFY_GLOBAL
+USR0578,36,Male,Free,2022,10,Pop,Europe,UK,Tablet,SPOTIFY_GLOBAL
+USR0579,44,Female,Free,2024,29,EDM,Europe,UAE,Desktop,SPOTIFY_GLOBAL
+USR0580,28,Female,Pro,2025,24,Hip-Hop,North America,Canada,Mobile,SPOTIFY_GLOBAL
+USR0581,23,Male,Free,2021,38,Pop,North America,India,Desktop,SPOTIFY_GLOBAL
+USR0582,20,Female,Pro,2025,37,EDM,South America,India,Tablet,SPOTIFY_GLOBAL
+USR0583,31,Female,Pro,2023,14,Indie,Asia,UK,Tablet,SPOTIFY_GLOBAL
+USR0584,22,Male,Pro,2021,26,Indie,Middle East,UAE,Mobile,SPOTIFY_GLOBAL
+USR0585,27,Female,Pro,2025,36,EDM,North America,USA,Tablet,SPOTIFY_GLOBAL
+USR0586,19,Female,Pro,2023,7,Pop,North America,India,Tablet,SPOTIFY_GLOBAL
+USR0587,21,Female,Free,2023,3,Rock,Europe,Australia,Mobile,SPOTIFY_GLOBAL
+USR0588,26,Female,Pro,2026,28,EDM,South America,Canada,Tablet,SPOTIFY_GLOBAL
+USR0589,27,Male,Free,2022,4,Rock,North America,Germany,Tablet,SPOTIFY_GLOBAL
+USR0590,21,Male,Free,2020,15,Rock,South America,Canada,Desktop,SPOTIFY_GLOBAL
+USR0591,37,Male,Free,2024,28,Pop,Middle East,UK,Desktop,SPOTIFY_GLOBAL
+USR0592,26,Male,Pro,2023,4,Rock,Europe,USA,Tablet,SPOTIFY_GLOBAL
+USR0593,35,Female,Free,2026,27,Rock,North America,Australia,Mobile,SPOTIFY_GLOBAL
+USR0594,45,Male,Free,2020,35,EDM,Middle East,USA,Tablet,SPOTIFY_GLOBAL
+USR0595,29,Male,Free,2023,15,Hip-Hop,South America,Australia,Tablet,SPOTIFY_GLOBAL
+USR0596,39,Male,Pro,2020,15,Hip-Hop,Middle East,India,Mobile,SPOTIFY_GLOBAL
+USR0597,21,Male,Free,2024,21,Hip-Hop,North America,USA,Mobile,SPOTIFY_GLOBAL
+USR0598,22,Female,Pro,2026,2,Indie,Asia,Australia,Mobile,SPOTIFY_GLOBAL
+USR0599,34,Female,Free,2025,3,Pop,South America,Germany,Desktop,SPOTIFY_GLOBAL
+USR0600,16,Female,Free,2025,28,Pop,Asia,Germany,Desktop,SPOTIFY_GLOBAL

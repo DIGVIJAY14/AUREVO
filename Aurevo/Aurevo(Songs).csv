@@ -1,0 +1,401 @@
+Song ID,Song Name,Artist Name,Album Name,Mood Category,Language,Genre,Duration (Seconds),Release Year,Explicit Content (Yes/No),Lyrics Available (Yes/No),Platform ID
+SNG0001,Silent Tears,Arijit Singh,Desi Nights,Motivation,English,EDM,323,2019,No,No,SPOTIFY_GLOBAL
+SNG0002,Midnight Drive,Taylor Swift,Desi Nights,Romantic,Telugu,Hip-Hop,309,2020,Yes,Yes,SPOTIFY_GLOBAL
+SNG0003,Echoes of You,Anirudh,Soul Beats,Romantic,English,Rock,409,2019,Yes,No,SPOTIFY_GLOBAL
+SNG0004,Midnight Drive,Taylor Swift,Desi Nights,Sad,English,Rock,155,2016,Yes,Yes,SPOTIFY_GLOBAL
+SNG0005,Love Symphony,Arijit Singh,Infinity,Sad,Telugu,EDM,414,2017,No,No,SPOTIFY_GLOBAL
+SNG0006,Fire Within,Taylor Swift,Global Hits,Party,Punjabi,Classical,184,2025,No,No,SPOTIFY_GLOBAL
+SNG0007,Dil Ki Baat,Sid Sriram,Desi Nights,Romantic,Punjabi,EDM,165,2020,No,Yes,SPOTIFY_GLOBAL
+SNG0008,Dil Ki Baat,Taylor Swift,Infinity,Motivation,Telugu,Classical,378,2015,Yes,Yes,SPOTIFY_GLOBAL
+SNG0009,Love Symphony,Shreya Ghoshal,Infinity,Sad,Hindi,Hip-Hop,177,2022,No,No,SPOTIFY_GLOBAL
+SNG0010,Dream Chaser,Anirudh,Viral Vibes,Motivation,Telugu,Pop,414,2018,No,No,SPOTIFY_GLOBAL
+SNG0011,Silent Tears,Shreya Ghoshal,Desi Nights,Emotional,Punjabi,Indie,165,2019,Yes,Yes,SPOTIFY_GLOBAL
+SNG0012,Dil Ki Baat,Armaan Malik,Soul Beats,Chill,Tamil,Indie,130,2025,Yes,No,SPOTIFY_GLOBAL
+SNG0013,Love Symphony,Arijit Singh,Desi Nights,Motivation,Hindi,Pop,146,2021,No,Yes,SPOTIFY_GLOBAL
+SNG0014,Summer Beats,Sid Sriram,Soul Beats,Sad,Hindi,Hip-Hop,337,2019,No,Yes,SPOTIFY_GLOBAL
+SNG0015,Echoes of You,Ed Sheeran,Desi Nights,Chill,Hindi,Pop,135,2019,Yes,No,SPOTIFY_GLOBAL
+SNG0016,Urban Nights,Armaan Malik,Viral Vibes,Chill,Hindi,Pop,177,2017,No,Yes,SPOTIFY_GLOBAL
+SNG0017,Silent Tears,Anirudh,Global Hits,Chill,English,Pop,264,2016,Yes,No,SPOTIFY_GLOBAL
+SNG0018,Rise Again,Arijit Singh,Soul Beats,Romantic,English,Hip-Hop,350,2015,No,No,SPOTIFY_GLOBAL
+SNG0019,Echoes of You,Sid Sriram,Soul Beats,Emotional,Telugu,EDM,284,2017,No,No,SPOTIFY_GLOBAL
+SNG0020,Broken Strings,Anirudh,Melody Lane,Romantic,English,Classical,272,2023,No,No,SPOTIFY_GLOBAL
+SNG0021,Love Symphony,Sid Sriram,Infinity,Party,Punjabi,EDM,353,2021,No,Yes,SPOTIFY_GLOBAL
+SNG0022,Love Symphony,Anirudh,Global Hits,Motivation,Punjabi,Rock,243,2018,Yes,Yes,SPOTIFY_GLOBAL
+SNG0023,Lonely Road,AP Dhillon,Desi Nights,Chill,English,EDM,349,2015,No,Yes,SPOTIFY_GLOBAL
+SNG0024,Lonely Road,Sid Sriram,Desi Nights,Chill,Telugu,Pop,420,2019,Yes,No,SPOTIFY_GLOBAL
+SNG0025,Fire Within,Arijit Singh,Desi Nights,Party,English,Pop,175,2016,No,No,SPOTIFY_GLOBAL
+SNG0026,Silent Tears,Shreya Ghoshal,Viral Vibes,Romantic,English,Hip-Hop,379,2023,Yes,No,SPOTIFY_GLOBAL
+SNG0027,Dream Chaser,AP Dhillon,Viral Vibes,Motivation,Hindi,Pop,406,2022,Yes,No,SPOTIFY_GLOBAL
+SNG0028,Dream Chaser,Anirudh,Global Hits,Motivation,Punjabi,Hip-Hop,228,2025,Yes,Yes,SPOTIFY_GLOBAL
+SNG0029,Dil Ki Baat,Anirudh,Global Hits,Sad,English,Classical,310,2018,No,No,SPOTIFY_GLOBAL
+SNG0030,Silent Tears,AP Dhillon,Melody Lane,Sad,Telugu,Hip-Hop,314,2016,Yes,No,SPOTIFY_GLOBAL
+SNG0031,Dil Ki Baat,Anirudh,Desi Nights,Chill,Telugu,Indie,367,2016,No,Yes,SPOTIFY_GLOBAL
+SNG0032,Broken Strings,AP Dhillon,Soul Beats,Romantic,Hindi,Hip-Hop,175,2023,Yes,No,SPOTIFY_GLOBAL
+SNG0033,Rise Again,Shreya Ghoshal,Viral Vibes,Chill,Tamil,Pop,390,2018,Yes,Yes,SPOTIFY_GLOBAL
+SNG0034,Dil Ki Baat,Shreya Ghoshal,Melody Lane,Motivation,Hindi,Classical,348,2025,Yes,Yes,SPOTIFY_GLOBAL
+SNG0035,Fire Within,Sid Sriram,Melody Lane,Motivation,Hindi,EDM,385,2020,No,No,SPOTIFY_GLOBAL
+SNG0036,Lonely Road,Anirudh,Melody Lane,Motivation,Telugu,Indie,236,2023,Yes,Yes,SPOTIFY_GLOBAL
+SNG0037,Midnight Drive,Taylor Swift,Global Hits,Party,Telugu,Hip-Hop,235,2022,Yes,No,SPOTIFY_GLOBAL
+SNG0038,Lonely Road,AP Dhillon,Viral Vibes,Emotional,Punjabi,Hip-Hop,228,2020,Yes,Yes,SPOTIFY_GLOBAL
+SNG0039,Rise Again,AP Dhillon,Soul Beats,Sad,Hindi,Hip-Hop,321,2022,No,Yes,SPOTIFY_GLOBAL
+SNG0040,Urban Nights,AP Dhillon,Global Hits,Motivation,Punjabi,Hip-Hop,232,2015,Yes,Yes,SPOTIFY_GLOBAL
+SNG0041,Dil Ki Baat,Arijit Singh,Soul Beats,Romantic,English,EDM,392,2018,No,Yes,SPOTIFY_GLOBAL
+SNG0042,Love Symphony,Taylor Swift,Melody Lane,Motivation,English,EDM,375,2021,No,No,SPOTIFY_GLOBAL
+SNG0043,Dil Ki Baat,Armaan Malik,Global Hits,Emotional,Punjabi,Indie,266,2017,No,No,SPOTIFY_GLOBAL
+SNG0044,Lonely Road,Shreya Ghoshal,Soul Beats,Romantic,Telugu,Hip-Hop,275,2017,No,Yes,SPOTIFY_GLOBAL
+SNG0045,Broken Strings,Arijit Singh,Infinity,Emotional,Hindi,EDM,317,2020,Yes,No,SPOTIFY_GLOBAL
+SNG0046,Broken Strings,AP Dhillon,Desi Nights,Romantic,Hindi,Hip-Hop,228,2023,Yes,Yes,SPOTIFY_GLOBAL
+SNG0047,Rise Again,Armaan Malik,Infinity,Motivation,Telugu,Rock,386,2016,No,No,SPOTIFY_GLOBAL
+SNG0048,Broken Strings,Ed Sheeran,Desi Nights,Chill,Tamil,Rock,176,2025,Yes,Yes,SPOTIFY_GLOBAL
+SNG0049,Broken Strings,Arijit Singh,Desi Nights,Emotional,Tamil,Pop,287,2016,Yes,Yes,SPOTIFY_GLOBAL
+SNG0050,Dream Chaser,Taylor Swift,Global Hits,Party,Telugu,Classical,371,2023,Yes,Yes,SPOTIFY_GLOBAL
+SNG0051,Dil Ki Baat,AP Dhillon,Viral Vibes,Romantic,Punjabi,Classical,388,2016,No,No,SPOTIFY_GLOBAL
+SNG0052,Love Symphony,Anirudh,Viral Vibes,Chill,Tamil,Indie,301,2022,No,Yes,SPOTIFY_GLOBAL
+SNG0053,Fire Within,Shreya Ghoshal,Infinity,Romantic,Hindi,Rock,264,2020,No,No,SPOTIFY_GLOBAL
+SNG0054,Dil Ki Baat,Armaan Malik,Soul Beats,Romantic,Telugu,EDM,372,2024,Yes,No,SPOTIFY_GLOBAL
+SNG0055,Silent Tears,AP Dhillon,Global Hits,Emotional,Punjabi,Classical,162,2021,Yes,No,SPOTIFY_GLOBAL
+SNG0056,Echoes of You,Taylor Swift,Soul Beats,Romantic,Telugu,Hip-Hop,130,2023,Yes,Yes,SPOTIFY_GLOBAL
+SNG0057,Dil Ki Baat,Ed Sheeran,Soul Beats,Chill,Punjabi,Rock,330,2018,No,Yes,SPOTIFY_GLOBAL
+SNG0058,Midnight Drive,Sid Sriram,Viral Vibes,Emotional,Telugu,Indie,361,2023,No,Yes,SPOTIFY_GLOBAL
+SNG0059,Silent Tears,Shreya Ghoshal,Infinity,Emotional,English,Rock,221,2018,Yes,No,SPOTIFY_GLOBAL
+SNG0060,Lonely Road,Anirudh,Viral Vibes,Romantic,Punjabi,Classical,351,2015,No,No,SPOTIFY_GLOBAL
+SNG0061,Midnight Drive,Sid Sriram,Soul Beats,Sad,Punjabi,EDM,405,2022,No,Yes,SPOTIFY_GLOBAL
+SNG0062,Dil Ki Baat,Ed Sheeran,Soul Beats,Party,Telugu,Rock,380,2023,No,Yes,SPOTIFY_GLOBAL
+SNG0063,Midnight Drive,Armaan Malik,Viral Vibes,Party,Tamil,Hip-Hop,215,2022,Yes,No,SPOTIFY_GLOBAL
+SNG0064,Echoes of You,Sid Sriram,Viral Vibes,Motivation,Telugu,Classical,321,2022,Yes,No,SPOTIFY_GLOBAL
+SNG0065,Love Symphony,AP Dhillon,Soul Beats,Sad,Telugu,Classical,293,2016,No,Yes,SPOTIFY_GLOBAL
+SNG0066,Love Symphony,Armaan Malik,Viral Vibes,Sad,Tamil,Rock,289,2025,Yes,Yes,SPOTIFY_GLOBAL
+SNG0067,Fire Within,Shreya Ghoshal,Infinity,Sad,Tamil,Hip-Hop,371,2023,No,Yes,SPOTIFY_GLOBAL
+SNG0068,Love Symphony,Sid Sriram,Infinity,Motivation,Telugu,Pop,147,2023,No,Yes,SPOTIFY_GLOBAL
+SNG0069,Dream Chaser,Taylor Swift,Viral Vibes,Emotional,Telugu,Hip-Hop,256,2019,Yes,Yes,SPOTIFY_GLOBAL
+SNG0070,Broken Strings,Shreya Ghoshal,Global Hits,Emotional,English,Indie,162,2020,No,No,SPOTIFY_GLOBAL
+SNG0071,Dream Chaser,Sid Sriram,Infinity,Emotional,Hindi,Indie,144,2021,No,Yes,SPOTIFY_GLOBAL
+SNG0072,Silent Tears,Taylor Swift,Desi Nights,Party,Tamil,EDM,297,2017,No,No,SPOTIFY_GLOBAL
+SNG0073,Rise Again,Arijit Singh,Soul Beats,Romantic,Hindi,Hip-Hop,358,2018,Yes,Yes,SPOTIFY_GLOBAL
+SNG0074,Fire Within,Anirudh,Soul Beats,Chill,Punjabi,Rock,343,2022,No,No,SPOTIFY_GLOBAL
+SNG0075,Echoes of You,Anirudh,Viral Vibes,Motivation,Hindi,EDM,412,2015,No,No,SPOTIFY_GLOBAL
+SNG0076,Summer Beats,Sid Sriram,Melody Lane,Party,Tamil,Hip-Hop,333,2022,No,Yes,SPOTIFY_GLOBAL
+SNG0077,Urban Nights,Shreya Ghoshal,Infinity,Emotional,English,Classical,127,2015,No,Yes,SPOTIFY_GLOBAL
+SNG0078,Love Symphony,Armaan Malik,Viral Vibes,Motivation,English,Indie,185,2017,Yes,No,SPOTIFY_GLOBAL
+SNG0079,Summer Beats,Arijit Singh,Infinity,Party,English,Pop,233,2022,No,Yes,SPOTIFY_GLOBAL
+SNG0080,Dil Ki Baat,AP Dhillon,Melody Lane,Motivation,Hindi,Hip-Hop,162,2015,No,No,SPOTIFY_GLOBAL
+SNG0081,Midnight Drive,Shreya Ghoshal,Soul Beats,Sad,Hindi,Hip-Hop,170,2025,Yes,No,SPOTIFY_GLOBAL
+SNG0082,Midnight Drive,Arijit Singh,Desi Nights,Chill,Hindi,Rock,369,2019,No,No,SPOTIFY_GLOBAL
+SNG0083,Broken Strings,Arijit Singh,Viral Vibes,Emotional,Hindi,Indie,360,2020,Yes,Yes,SPOTIFY_GLOBAL
+SNG0084,Dream Chaser,Armaan Malik,Global Hits,Emotional,Punjabi,Pop,246,2020,Yes,Yes,SPOTIFY_GLOBAL
+SNG0085,Summer Beats,Taylor Swift,Melody Lane,Party,English,Classical,352,2016,Yes,Yes,SPOTIFY_GLOBAL
+SNG0086,Fire Within,AP Dhillon,Viral Vibes,Party,Hindi,Rock,347,2021,No,Yes,SPOTIFY_GLOBAL
+SNG0087,Midnight Drive,Ed Sheeran,Global Hits,Chill,Punjabi,Rock,236,2020,No,No,SPOTIFY_GLOBAL
+SNG0088,Dil Ki Baat,Taylor Swift,Global Hits,Chill,Telugu,Rock,369,2019,Yes,Yes,SPOTIFY_GLOBAL
+SNG0089,Lonely Road,Shreya Ghoshal,Viral Vibes,Party,Tamil,Indie,251,2019,No,No,SPOTIFY_GLOBAL
+SNG0090,Silent Tears,Shreya Ghoshal,Melody Lane,Emotional,English,EDM,170,2016,Yes,Yes,SPOTIFY_GLOBAL
+SNG0091,Dream Chaser,Ed Sheeran,Infinity,Motivation,Tamil,Hip-Hop,380,2023,Yes,No,SPOTIFY_GLOBAL
+SNG0092,Fire Within,Taylor Swift,Infinity,Motivation,Telugu,Indie,270,2021,No,No,SPOTIFY_GLOBAL
+SNG0093,Urban Nights,Arijit Singh,Melody Lane,Romantic,Hindi,Pop,375,2015,No,No,SPOTIFY_GLOBAL
+SNG0094,Dil Ki Baat,Taylor Swift,Desi Nights,Chill,Hindi,Classical,178,2022,Yes,Yes,SPOTIFY_GLOBAL
+SNG0095,Urban Nights,Ed Sheeran,Viral Vibes,Emotional,Punjabi,EDM,418,2024,Yes,Yes,SPOTIFY_GLOBAL
+SNG0096,Echoes of You,Shreya Ghoshal,Soul Beats,Party,Punjabi,Rock,170,2017,Yes,No,SPOTIFY_GLOBAL
+SNG0097,Urban Nights,Anirudh,Global Hits,Motivation,Punjabi,Classical,420,2016,No,No,SPOTIFY_GLOBAL
+SNG0098,Fire Within,Sid Sriram,Desi Nights,Sad,English,Hip-Hop,299,2019,No,Yes,SPOTIFY_GLOBAL
+SNG0099,Silent Tears,Taylor Swift,Global Hits,Chill,Hindi,Indie,314,2021,No,Yes,SPOTIFY_GLOBAL
+SNG0100,Dream Chaser,AP Dhillon,Soul Beats,Emotional,Telugu,Pop,394,2015,No,No,SPOTIFY_GLOBAL
+SNG0101,Silent Tears,AP Dhillon,Desi Nights,Party,Punjabi,EDM,269,2017,Yes,Yes,SPOTIFY_GLOBAL
+SNG0102,Summer Beats,Taylor Swift,Desi Nights,Emotional,Tamil,Rock,341,2019,Yes,Yes,SPOTIFY_GLOBAL
+SNG0103,Dil Ki Baat,AP Dhillon,Viral Vibes,Motivation,Punjabi,Pop,261,2022,Yes,No,SPOTIFY_GLOBAL
+SNG0104,Silent Tears,Shreya Ghoshal,Global Hits,Emotional,Hindi,Indie,142,2015,Yes,No,SPOTIFY_GLOBAL
+SNG0105,Silent Tears,Taylor Swift,Infinity,Chill,Hindi,Indie,386,2021,Yes,No,SPOTIFY_GLOBAL
+SNG0106,Urban Nights,Taylor Swift,Desi Nights,Party,Hindi,Rock,258,2023,No,No,SPOTIFY_GLOBAL
+SNG0107,Summer Beats,Anirudh,Desi Nights,Emotional,Telugu,Indie,394,2015,Yes,Yes,SPOTIFY_GLOBAL
+SNG0108,Rise Again,AP Dhillon,Global Hits,Motivation,Hindi,Classical,232,2021,No,Yes,SPOTIFY_GLOBAL
+SNG0109,Summer Beats,Sid Sriram,Infinity,Romantic,Punjabi,Pop,266,2019,No,Yes,SPOTIFY_GLOBAL
+SNG0110,Dil Ki Baat,Arijit Singh,Melody Lane,Sad,Telugu,Rock,147,2018,Yes,Yes,SPOTIFY_GLOBAL
+SNG0111,Echoes of You,Anirudh,Infinity,Party,Tamil,Indie,215,2021,Yes,Yes,SPOTIFY_GLOBAL
+SNG0112,Urban Nights,Ed Sheeran,Infinity,Romantic,Hindi,Pop,201,2018,Yes,Yes,SPOTIFY_GLOBAL
+SNG0113,Fire Within,Shreya Ghoshal,Melody Lane,Motivation,Tamil,Rock,393,2021,No,No,SPOTIFY_GLOBAL
+SNG0114,Fire Within,Armaan Malik,Viral Vibes,Romantic,English,Indie,316,2020,No,Yes,SPOTIFY_GLOBAL
+SNG0115,Urban Nights,Anirudh,Melody Lane,Sad,Telugu,Classical,154,2025,No,Yes,SPOTIFY_GLOBAL
+SNG0116,Dil Ki Baat,Shreya Ghoshal,Melody Lane,Party,English,Rock,136,2015,No,Yes,SPOTIFY_GLOBAL
+SNG0117,Rise Again,Anirudh,Desi Nights,Emotional,Tamil,Indie,150,2025,Yes,Yes,SPOTIFY_GLOBAL
+SNG0118,Midnight Drive,Arijit Singh,Desi Nights,Sad,Hindi,Pop,345,2021,No,Yes,SPOTIFY_GLOBAL
+SNG0119,Love Symphony,Arijit Singh,Viral Vibes,Emotional,English,Hip-Hop,309,2019,Yes,Yes,SPOTIFY_GLOBAL
+SNG0120,Midnight Drive,AP Dhillon,Infinity,Chill,Punjabi,Classical,416,2018,Yes,No,SPOTIFY_GLOBAL
+SNG0121,Midnight Drive,Taylor Swift,Global Hits,Motivation,English,Hip-Hop,141,2021,Yes,Yes,SPOTIFY_GLOBAL
+SNG0122,Lonely Road,Ed Sheeran,Desi Nights,Chill,Tamil,Indie,321,2018,No,Yes,SPOTIFY_GLOBAL
+SNG0123,Dil Ki Baat,Sid Sriram,Desi Nights,Romantic,Punjabi,Pop,144,2025,Yes,Yes,SPOTIFY_GLOBAL
+SNG0124,Echoes of You,Taylor Swift,Global Hits,Motivation,Tamil,EDM,167,2025,No,No,SPOTIFY_GLOBAL
+SNG0125,Silent Tears,Taylor Swift,Desi Nights,Sad,English,EDM,199,2021,No,Yes,SPOTIFY_GLOBAL
+SNG0126,Broken Strings,Ed Sheeran,Melody Lane,Chill,Hindi,EDM,412,2020,No,No,SPOTIFY_GLOBAL
+SNG0127,Dream Chaser,Arijit Singh,Desi Nights,Motivation,Punjabi,EDM,212,2015,No,Yes,SPOTIFY_GLOBAL
+SNG0128,Dream Chaser,Arijit Singh,Desi Nights,Romantic,Punjabi,Indie,395,2020,No,Yes,SPOTIFY_GLOBAL
+SNG0129,Fire Within,Sid Sriram,Infinity,Romantic,Punjabi,EDM,237,2017,No,No,SPOTIFY_GLOBAL
+SNG0130,Summer Beats,Anirudh,Viral Vibes,Party,Hindi,Hip-Hop,191,2017,Yes,Yes,SPOTIFY_GLOBAL
+SNG0131,Summer Beats,Anirudh,Desi Nights,Emotional,Punjabi,Hip-Hop,205,2021,No,Yes,SPOTIFY_GLOBAL
+SNG0132,Lonely Road,Taylor Swift,Viral Vibes,Emotional,Tamil,Classical,307,2020,Yes,Yes,SPOTIFY_GLOBAL
+SNG0133,Dil Ki Baat,AP Dhillon,Viral Vibes,Sad,Telugu,Hip-Hop,300,2023,No,Yes,SPOTIFY_GLOBAL
+SNG0134,Echoes of You,Sid Sriram,Melody Lane,Chill,Telugu,EDM,257,2016,No,No,SPOTIFY_GLOBAL
+SNG0135,Love Symphony,Shreya Ghoshal,Melody Lane,Chill,Tamil,EDM,344,2015,Yes,Yes,SPOTIFY_GLOBAL
+SNG0136,Lonely Road,Ed Sheeran,Global Hits,Emotional,English,Indie,132,2018,Yes,No,SPOTIFY_GLOBAL
+SNG0137,Dream Chaser,Shreya Ghoshal,Desi Nights,Chill,Punjabi,Rock,346,2024,Yes,Yes,SPOTIFY_GLOBAL
+SNG0138,Silent Tears,Ed Sheeran,Viral Vibes,Emotional,Hindi,Indie,302,2018,No,Yes,SPOTIFY_GLOBAL
+SNG0139,Summer Beats,Sid Sriram,Infinity,Romantic,English,EDM,267,2018,Yes,Yes,SPOTIFY_GLOBAL
+SNG0140,Dil Ki Baat,Sid Sriram,Infinity,Chill,Hindi,Indie,169,2024,Yes,Yes,SPOTIFY_GLOBAL
+SNG0141,Love Symphony,AP Dhillon,Infinity,Sad,Punjabi,EDM,192,2016,Yes,No,SPOTIFY_GLOBAL
+SNG0142,Dil Ki Baat,Armaan Malik,Melody Lane,Motivation,Tamil,EDM,202,2020,Yes,No,SPOTIFY_GLOBAL
+SNG0143,Dream Chaser,AP Dhillon,Viral Vibes,Sad,English,Hip-Hop,414,2018,No,Yes,SPOTIFY_GLOBAL
+SNG0144,Dil Ki Baat,Armaan Malik,Infinity,Party,Tamil,EDM,125,2019,No,No,SPOTIFY_GLOBAL
+SNG0145,Dream Chaser,Armaan Malik,Viral Vibes,Sad,Tamil,Hip-Hop,193,2022,Yes,No,SPOTIFY_GLOBAL
+SNG0146,Midnight Drive,Shreya Ghoshal,Soul Beats,Romantic,Hindi,Classical,250,2023,Yes,No,SPOTIFY_GLOBAL
+SNG0147,Lonely Road,Arijit Singh,Viral Vibes,Chill,Tamil,Classical,253,2025,No,Yes,SPOTIFY_GLOBAL
+SNG0148,Midnight Drive,Ed Sheeran,Infinity,Romantic,Tamil,Pop,212,2022,Yes,Yes,SPOTIFY_GLOBAL
+SNG0149,Dil Ki Baat,Ed Sheeran,Infinity,Sad,Hindi,Indie,252,2015,No,Yes,SPOTIFY_GLOBAL
+SNG0150,Broken Strings,AP Dhillon,Viral Vibes,Chill,English,Indie,192,2022,No,No,SPOTIFY_GLOBAL
+SNG0151,Dream Chaser,Sid Sriram,Infinity,Chill,English,EDM,350,2018,No,Yes,SPOTIFY_GLOBAL
+SNG0152,Summer Beats,Arijit Singh,Soul Beats,Romantic,Punjabi,Classical,304,2016,No,No,SPOTIFY_GLOBAL
+SNG0153,Lonely Road,Armaan Malik,Global Hits,Sad,English,Classical,344,2016,Yes,Yes,SPOTIFY_GLOBAL
+SNG0154,Echoes of You,AP Dhillon,Melody Lane,Sad,Telugu,Pop,401,2019,Yes,Yes,SPOTIFY_GLOBAL
+SNG0155,Lonely Road,Armaan Malik,Global Hits,Chill,Punjabi,Classical,188,2015,Yes,No,SPOTIFY_GLOBAL
+SNG0156,Urban Nights,Armaan Malik,Global Hits,Chill,Punjabi,Indie,265,2019,Yes,No,SPOTIFY_GLOBAL
+SNG0157,Echoes of You,Armaan Malik,Viral Vibes,Romantic,Tamil,EDM,174,2023,Yes,Yes,SPOTIFY_GLOBAL
+SNG0158,Urban Nights,Ed Sheeran,Melody Lane,Sad,Punjabi,Classical,224,2019,Yes,No,SPOTIFY_GLOBAL
+SNG0159,Dream Chaser,Ed Sheeran,Viral Vibes,Emotional,Tamil,Indie,270,2015,No,Yes,SPOTIFY_GLOBAL
+SNG0160,Broken Strings,AP Dhillon,Desi Nights,Emotional,Tamil,Pop,418,2023,No,No,SPOTIFY_GLOBAL
+SNG0161,Lonely Road,Armaan Malik,Global Hits,Chill,Tamil,Hip-Hop,370,2018,Yes,No,SPOTIFY_GLOBAL
+SNG0162,Midnight Drive,Arijit Singh,Viral Vibes,Motivation,Telugu,Classical,327,2017,No,No,SPOTIFY_GLOBAL
+SNG0163,Broken Strings,Arijit Singh,Desi Nights,Party,English,Pop,332,2024,Yes,Yes,SPOTIFY_GLOBAL
+SNG0164,Dream Chaser,Anirudh,Soul Beats,Chill,Tamil,Hip-Hop,300,2024,Yes,Yes,SPOTIFY_GLOBAL
+SNG0165,Summer Beats,Arijit Singh,Melody Lane,Party,Hindi,Indie,275,2017,No,No,SPOTIFY_GLOBAL
+SNG0166,Midnight Drive,Armaan Malik,Infinity,Romantic,Punjabi,Rock,295,2023,No,Yes,SPOTIFY_GLOBAL
+SNG0167,Love Symphony,Sid Sriram,Global Hits,Emotional,Hindi,EDM,332,2016,Yes,Yes,SPOTIFY_GLOBAL
+SNG0168,Broken Strings,AP Dhillon,Desi Nights,Motivation,Hindi,Rock,335,2023,Yes,No,SPOTIFY_GLOBAL
+SNG0169,Dream Chaser,Armaan Malik,Infinity,Emotional,English,Indie,181,2020,No,No,SPOTIFY_GLOBAL
+SNG0170,Midnight Drive,Shreya Ghoshal,Global Hits,Romantic,Punjabi,Classical,303,2025,No,No,SPOTIFY_GLOBAL
+SNG0171,Love Symphony,Sid Sriram,Infinity,Chill,Hindi,Pop,301,2017,Yes,Yes,SPOTIFY_GLOBAL
+SNG0172,Broken Strings,Ed Sheeran,Melody Lane,Sad,Punjabi,EDM,225,2020,Yes,Yes,SPOTIFY_GLOBAL
+SNG0173,Rise Again,Sid Sriram,Soul Beats,Party,Punjabi,Classical,358,2025,No,No,SPOTIFY_GLOBAL
+SNG0174,Rise Again,Anirudh,Melody Lane,Party,Hindi,Indie,388,2017,No,No,SPOTIFY_GLOBAL
+SNG0175,Dream Chaser,Armaan Malik,Soul Beats,Emotional,Hindi,Hip-Hop,213,2023,Yes,No,SPOTIFY_GLOBAL
+SNG0176,Love Symphony,AP Dhillon,Viral Vibes,Chill,Tamil,Indie,250,2023,Yes,No,SPOTIFY_GLOBAL
+SNG0177,Dream Chaser,Shreya Ghoshal,Infinity,Motivation,Hindi,Indie,310,2016,No,No,SPOTIFY_GLOBAL
+SNG0178,Dream Chaser,Ed Sheeran,Desi Nights,Romantic,Tamil,Rock,215,2020,No,Yes,SPOTIFY_GLOBAL
+SNG0179,Dream Chaser,Ed Sheeran,Infinity,Emotional,Tamil,Indie,209,2018,Yes,Yes,SPOTIFY_GLOBAL
+SNG0180,Urban Nights,Anirudh,Infinity,Romantic,English,Indie,275,2022,No,Yes,SPOTIFY_GLOBAL
+SNG0181,Fire Within,Anirudh,Melody Lane,Sad,Hindi,Indie,242,2017,Yes,Yes,SPOTIFY_GLOBAL
+SNG0182,Love Symphony,Armaan Malik,Global Hits,Sad,Telugu,Indie,152,2022,No,Yes,SPOTIFY_GLOBAL
+SNG0183,Broken Strings,Shreya Ghoshal,Infinity,Party,Hindi,Rock,403,2020,No,Yes,SPOTIFY_GLOBAL
+SNG0184,Midnight Drive,Anirudh,Desi Nights,Motivation,English,Rock,302,2019,Yes,Yes,SPOTIFY_GLOBAL
+SNG0185,Urban Nights,Sid Sriram,Soul Beats,Motivation,Hindi,EDM,280,2020,No,Yes,SPOTIFY_GLOBAL
+SNG0186,Echoes of You,Sid Sriram,Melody Lane,Motivation,Punjabi,Hip-Hop,290,2021,No,No,SPOTIFY_GLOBAL
+SNG0187,Dream Chaser,Arijit Singh,Melody Lane,Chill,Tamil,EDM,416,2023,No,Yes,SPOTIFY_GLOBAL
+SNG0188,Dil Ki Baat,Taylor Swift,Infinity,Party,Telugu,EDM,297,2017,No,No,SPOTIFY_GLOBAL
+SNG0189,Dil Ki Baat,Ed Sheeran,Infinity,Motivation,Punjabi,Indie,137,2015,Yes,No,SPOTIFY_GLOBAL
+SNG0190,Love Symphony,Sid Sriram,Soul Beats,Motivation,English,Classical,316,2020,No,No,SPOTIFY_GLOBAL
+SNG0191,Silent Tears,Arijit Singh,Soul Beats,Party,Telugu,EDM,250,2022,Yes,Yes,SPOTIFY_GLOBAL
+SNG0192,Love Symphony,Sid Sriram,Viral Vibes,Chill,Telugu,EDM,126,2022,No,Yes,SPOTIFY_GLOBAL
+SNG0193,Dream Chaser,Anirudh,Global Hits,Chill,Telugu,Classical,373,2025,No,Yes,SPOTIFY_GLOBAL
+SNG0194,Echoes of You,Sid Sriram,Soul Beats,Motivation,Hindi,Classical,307,2024,No,No,SPOTIFY_GLOBAL
+SNG0195,Dream Chaser,Armaan Malik,Desi Nights,Sad,Hindi,Classical,238,2017,No,No,SPOTIFY_GLOBAL
+SNG0196,Rise Again,Arijit Singh,Global Hits,Romantic,English,Pop,294,2019,No,No,SPOTIFY_GLOBAL
+SNG0197,Lonely Road,Armaan Malik,Melody Lane,Chill,Telugu,EDM,180,2015,Yes,No,SPOTIFY_GLOBAL
+SNG0198,Echoes of You,Ed Sheeran,Viral Vibes,Party,Punjabi,Indie,355,2016,Yes,No,SPOTIFY_GLOBAL
+SNG0199,Echoes of You,Sid Sriram,Soul Beats,Motivation,Hindi,Hip-Hop,191,2015,No,Yes,SPOTIFY_GLOBAL
+SNG0200,Dil Ki Baat,AP Dhillon,Melody Lane,Chill,Tamil,Indie,321,2016,No,Yes,SPOTIFY_GLOBAL
+SNG0201,Broken Strings,Arijit Singh,Melody Lane,Chill,Tamil,Indie,198,2016,No,No,SPOTIFY_GLOBAL
+SNG0202,Fire Within,AP Dhillon,Viral Vibes,Romantic,English,Hip-Hop,377,2021,No,No,SPOTIFY_GLOBAL
+SNG0203,Rise Again,Armaan Malik,Infinity,Emotional,Punjabi,Hip-Hop,306,2023,Yes,Yes,SPOTIFY_GLOBAL
+SNG0204,Dil Ki Baat,Ed Sheeran,Desi Nights,Emotional,Telugu,Classical,222,2019,No,No,SPOTIFY_GLOBAL
+SNG0205,Dream Chaser,Ed Sheeran,Melody Lane,Romantic,Hindi,Pop,373,2020,Yes,Yes,SPOTIFY_GLOBAL
+SNG0206,Broken Strings,Anirudh,Soul Beats,Chill,Punjabi,Hip-Hop,252,2016,No,No,SPOTIFY_GLOBAL
+SNG0207,Broken Strings,Sid Sriram,Melody Lane,Sad,Telugu,Indie,208,2020,Yes,No,SPOTIFY_GLOBAL
+SNG0208,Broken Strings,Anirudh,Global Hits,Chill,English,Pop,250,2018,No,No,SPOTIFY_GLOBAL
+SNG0209,Broken Strings,Taylor Swift,Global Hits,Motivation,Punjabi,Hip-Hop,325,2018,No,Yes,SPOTIFY_GLOBAL
+SNG0210,Silent Tears,Sid Sriram,Global Hits,Chill,Punjabi,Indie,257,2017,No,No,SPOTIFY_GLOBAL
+SNG0211,Silent Tears,Ed Sheeran,Melody Lane,Motivation,English,Pop,124,2021,Yes,Yes,SPOTIFY_GLOBAL
+SNG0212,Urban Nights,Arijit Singh,Soul Beats,Sad,English,Hip-Hop,132,2020,Yes,No,SPOTIFY_GLOBAL
+SNG0213,Summer Beats,Armaan Malik,Soul Beats,Party,English,Indie,362,2015,Yes,No,SPOTIFY_GLOBAL
+SNG0214,Fire Within,Anirudh,Desi Nights,Romantic,Punjabi,EDM,178,2023,No,No,SPOTIFY_GLOBAL
+SNG0215,Echoes of You,Taylor Swift,Soul Beats,Sad,English,Classical,219,2016,Yes,No,SPOTIFY_GLOBAL
+SNG0216,Fire Within,Ed Sheeran,Melody Lane,Sad,Telugu,Hip-Hop,417,2023,No,No,SPOTIFY_GLOBAL
+SNG0217,Summer Beats,Arijit Singh,Soul Beats,Motivation,Punjabi,Pop,138,2015,No,Yes,SPOTIFY_GLOBAL
+SNG0218,Summer Beats,Ed Sheeran,Soul Beats,Chill,Tamil,Pop,278,2017,No,No,SPOTIFY_GLOBAL
+SNG0219,Echoes of You,Armaan Malik,Infinity,Party,Punjabi,Hip-Hop,412,2022,Yes,No,SPOTIFY_GLOBAL
+SNG0220,Rise Again,Arijit Singh,Global Hits,Emotional,Hindi,Pop,377,2022,No,No,SPOTIFY_GLOBAL
+SNG0221,Silent Tears,Sid Sriram,Infinity,Emotional,Punjabi,Classical,150,2020,Yes,No,SPOTIFY_GLOBAL
+SNG0222,Dil Ki Baat,Sid Sriram,Viral Vibes,Motivation,Punjabi,Hip-Hop,365,2015,No,Yes,SPOTIFY_GLOBAL
+SNG0223,Summer Beats,Anirudh,Desi Nights,Romantic,Tamil,Rock,176,2019,Yes,Yes,SPOTIFY_GLOBAL
+SNG0224,Midnight Drive,Anirudh,Soul Beats,Motivation,English,Classical,247,2022,No,Yes,SPOTIFY_GLOBAL
+SNG0225,Dream Chaser,Taylor Swift,Melody Lane,Chill,Punjabi,Classical,248,2017,Yes,No,SPOTIFY_GLOBAL
+SNG0226,Summer Beats,Shreya Ghoshal,Viral Vibes,Motivation,Punjabi,Indie,251,2021,Yes,Yes,SPOTIFY_GLOBAL
+SNG0227,Dream Chaser,Anirudh,Infinity,Party,Punjabi,Rock,323,2019,No,Yes,SPOTIFY_GLOBAL
+SNG0228,Rise Again,Armaan Malik,Global Hits,Romantic,Punjabi,Hip-Hop,256,2023,No,Yes,SPOTIFY_GLOBAL
+SNG0229,Dream Chaser,AP Dhillon,Global Hits,Party,Hindi,EDM,175,2024,No,No,SPOTIFY_GLOBAL
+SNG0230,Summer Beats,AP Dhillon,Desi Nights,Romantic,Telugu,Hip-Hop,377,2017,No,Yes,SPOTIFY_GLOBAL
+SNG0231,Dil Ki Baat,Arijit Singh,Global Hits,Chill,Telugu,Classical,165,2019,No,Yes,SPOTIFY_GLOBAL
+SNG0232,Silent Tears,Anirudh,Viral Vibes,Motivation,Telugu,Pop,153,2022,Yes,Yes,SPOTIFY_GLOBAL
+SNG0233,Summer Beats,Taylor Swift,Desi Nights,Romantic,Telugu,Indie,416,2020,Yes,Yes,SPOTIFY_GLOBAL
+SNG0234,Rise Again,Anirudh,Desi Nights,Sad,English,Pop,343,2020,No,No,SPOTIFY_GLOBAL
+SNG0235,Broken Strings,Arijit Singh,Infinity,Chill,English,Indie,381,2019,No,Yes,SPOTIFY_GLOBAL
+SNG0236,Summer Beats,Anirudh,Viral Vibes,Romantic,Hindi,Hip-Hop,341,2019,No,Yes,SPOTIFY_GLOBAL
+SNG0237,Midnight Drive,AP Dhillon,Viral Vibes,Romantic,Hindi,Classical,199,2016,Yes,Yes,SPOTIFY_GLOBAL
+SNG0238,Fire Within,Arijit Singh,Viral Vibes,Romantic,Telugu,Hip-Hop,184,2022,Yes,No,SPOTIFY_GLOBAL
+SNG0239,Love Symphony,Ed Sheeran,Viral Vibes,Motivation,Tamil,Classical,250,2020,No,No,SPOTIFY_GLOBAL
+SNG0240,Rise Again,Arijit Singh,Soul Beats,Sad,Hindi,Pop,214,2022,No,No,SPOTIFY_GLOBAL
+SNG0241,Urban Nights,AP Dhillon,Desi Nights,Chill,Telugu,EDM,226,2022,No,Yes,SPOTIFY_GLOBAL
+SNG0242,Midnight Drive,Anirudh,Desi Nights,Romantic,Tamil,EDM,191,2018,No,No,SPOTIFY_GLOBAL
+SNG0243,Lonely Road,Shreya Ghoshal,Soul Beats,Party,English,Indie,200,2023,Yes,Yes,SPOTIFY_GLOBAL
+SNG0244,Urban Nights,Taylor Swift,Melody Lane,Sad,Telugu,Classical,335,2021,No,Yes,SPOTIFY_GLOBAL
+SNG0245,Summer Beats,Ed Sheeran,Soul Beats,Motivation,Telugu,Hip-Hop,242,2025,No,No,SPOTIFY_GLOBAL
+SNG0246,Fire Within,Taylor Swift,Global Hits,Motivation,English,Indie,381,2015,No,No,SPOTIFY_GLOBAL
+SNG0247,Lonely Road,Shreya Ghoshal,Infinity,Romantic,Punjabi,Rock,236,2024,No,No,SPOTIFY_GLOBAL
+SNG0248,Echoes of You,Shreya Ghoshal,Infinity,Romantic,Hindi,Classical,276,2017,Yes,No,SPOTIFY_GLOBAL
+SNG0249,Fire Within,Taylor Swift,Soul Beats,Romantic,Punjabi,EDM,396,2018,Yes,No,SPOTIFY_GLOBAL
+SNG0250,Dream Chaser,Sid Sriram,Viral Vibes,Chill,Hindi,Indie,188,2019,No,Yes,SPOTIFY_GLOBAL
+SNG0251,Love Symphony,Sid Sriram,Soul Beats,Emotional,Tamil,EDM,389,2022,Yes,No,SPOTIFY_GLOBAL
+SNG0252,Midnight Drive,Ed Sheeran,Global Hits,Party,Tamil,Indie,121,2024,Yes,Yes,SPOTIFY_GLOBAL
+SNG0253,Urban Nights,Shreya Ghoshal,Desi Nights,Emotional,Telugu,Indie,121,2018,No,No,SPOTIFY_GLOBAL
+SNG0254,Midnight Drive,Taylor Swift,Global Hits,Chill,English,Pop,385,2025,No,Yes,SPOTIFY_GLOBAL
+SNG0255,Urban Nights,Armaan Malik,Desi Nights,Sad,Telugu,EDM,399,2025,No,No,SPOTIFY_GLOBAL
+SNG0256,Broken Strings,Arijit Singh,Global Hits,Emotional,Telugu,EDM,166,2015,Yes,Yes,SPOTIFY_GLOBAL
+SNG0257,Dream Chaser,Sid Sriram,Viral Vibes,Romantic,English,Hip-Hop,187,2025,Yes,Yes,SPOTIFY_GLOBAL
+SNG0258,Summer Beats,Sid Sriram,Infinity,Party,Telugu,Pop,138,2015,No,Yes,SPOTIFY_GLOBAL
+SNG0259,Summer Beats,Ed Sheeran,Global Hits,Romantic,Hindi,Indie,298,2024,No,No,SPOTIFY_GLOBAL
+SNG0260,Fire Within,Ed Sheeran,Melody Lane,Chill,Hindi,Indie,172,2017,Yes,Yes,SPOTIFY_GLOBAL
+SNG0261,Urban Nights,Armaan Malik,Infinity,Party,Hindi,EDM,182,2019,Yes,Yes,SPOTIFY_GLOBAL
+SNG0262,Urban Nights,Shreya Ghoshal,Soul Beats,Sad,Hindi,Hip-Hop,340,2016,Yes,Yes,SPOTIFY_GLOBAL
+SNG0263,Silent Tears,Taylor Swift,Viral Vibes,Emotional,Tamil,Rock,196,2023,No,No,SPOTIFY_GLOBAL
+SNG0264,Love Symphony,Anirudh,Desi Nights,Party,Hindi,Hip-Hop,213,2016,No,Yes,SPOTIFY_GLOBAL
+SNG0265,Rise Again,Sid Sriram,Infinity,Emotional,Tamil,Pop,204,2023,No,Yes,SPOTIFY_GLOBAL
+SNG0266,Summer Beats,Anirudh,Melody Lane,Motivation,Punjabi,Rock,140,2025,Yes,Yes,SPOTIFY_GLOBAL
+SNG0267,Echoes of You,Ed Sheeran,Viral Vibes,Emotional,Hindi,Indie,181,2024,Yes,No,SPOTIFY_GLOBAL
+SNG0268,Echoes of You,Shreya Ghoshal,Viral Vibes,Sad,Tamil,Rock,296,2016,No,No,SPOTIFY_GLOBAL
+SNG0269,Summer Beats,Shreya Ghoshal,Soul Beats,Motivation,Tamil,EDM,212,2017,Yes,Yes,SPOTIFY_GLOBAL
+SNG0270,Fire Within,AP Dhillon,Soul Beats,Motivation,Telugu,Classical,126,2024,No,No,SPOTIFY_GLOBAL
+SNG0271,Urban Nights,Arijit Singh,Infinity,Romantic,Tamil,Pop,329,2024,No,Yes,SPOTIFY_GLOBAL
+SNG0272,Love Symphony,Sid Sriram,Desi Nights,Emotional,English,Indie,164,2019,No,No,SPOTIFY_GLOBAL
+SNG0273,Love Symphony,Ed Sheeran,Desi Nights,Party,Punjabi,Classical,144,2024,No,Yes,SPOTIFY_GLOBAL
+SNG0274,Silent Tears,Armaan Malik,Global Hits,Sad,Punjabi,EDM,409,2023,Yes,Yes,SPOTIFY_GLOBAL
+SNG0275,Echoes of You,Sid Sriram,Viral Vibes,Sad,Hindi,EDM,247,2015,Yes,No,SPOTIFY_GLOBAL
+SNG0276,Echoes of You,Ed Sheeran,Melody Lane,Sad,Tamil,Indie,393,2023,No,Yes,SPOTIFY_GLOBAL
+SNG0277,Silent Tears,Armaan Malik,Soul Beats,Romantic,Punjabi,Indie,290,2020,Yes,Yes,SPOTIFY_GLOBAL
+SNG0278,Echoes of You,Anirudh,Infinity,Emotional,English,Pop,173,2018,No,Yes,SPOTIFY_GLOBAL
+SNG0279,Dil Ki Baat,Armaan Malik,Melody Lane,Motivation,Tamil,EDM,139,2024,Yes,Yes,SPOTIFY_GLOBAL
+SNG0280,Fire Within,Shreya Ghoshal,Melody Lane,Party,Tamil,Classical,310,2021,No,Yes,SPOTIFY_GLOBAL
+SNG0281,Love Symphony,Shreya Ghoshal,Infinity,Chill,English,Pop,299,2025,No,Yes,SPOTIFY_GLOBAL
+SNG0282,Love Symphony,Anirudh,Desi Nights,Party,English,Indie,374,2025,Yes,Yes,SPOTIFY_GLOBAL
+SNG0283,Echoes of You,Shreya Ghoshal,Viral Vibes,Motivation,Tamil,EDM,154,2017,Yes,Yes,SPOTIFY_GLOBAL
+SNG0284,Dream Chaser,Armaan Malik,Soul Beats,Chill,Punjabi,Classical,353,2022,No,Yes,SPOTIFY_GLOBAL
+SNG0285,Summer Beats,Arijit Singh,Melody Lane,Motivation,Hindi,Indie,349,2024,Yes,Yes,SPOTIFY_GLOBAL
+SNG0286,Dil Ki Baat,Ed Sheeran,Viral Vibes,Sad,Hindi,EDM,404,2018,Yes,Yes,SPOTIFY_GLOBAL
+SNG0287,Broken Strings,Taylor Swift,Global Hits,Emotional,Hindi,Indie,318,2019,Yes,Yes,SPOTIFY_GLOBAL
+SNG0288,Rise Again,Taylor Swift,Soul Beats,Party,Hindi,Indie,197,2017,No,No,SPOTIFY_GLOBAL
+SNG0289,Love Symphony,AP Dhillon,Desi Nights,Emotional,Tamil,Classical,302,2020,Yes,Yes,SPOTIFY_GLOBAL
+SNG0290,Midnight Drive,Taylor Swift,Melody Lane,Motivation,Hindi,Pop,193,2016,No,Yes,SPOTIFY_GLOBAL
+SNG0291,Broken Strings,Taylor Swift,Soul Beats,Sad,Hindi,Rock,377,2023,Yes,Yes,SPOTIFY_GLOBAL
+SNG0292,Summer Beats,AP Dhillon,Infinity,Motivation,Punjabi,Rock,207,2020,No,No,SPOTIFY_GLOBAL
+SNG0293,Lonely Road,Shreya Ghoshal,Viral Vibes,Romantic,Tamil,EDM,387,2024,Yes,No,SPOTIFY_GLOBAL
+SNG0294,Silent Tears,Anirudh,Viral Vibes,Party,Punjabi,Rock,398,2023,No,Yes,SPOTIFY_GLOBAL
+SNG0295,Dil Ki Baat,Ed Sheeran,Desi Nights,Motivation,Punjabi,Pop,349,2019,Yes,No,SPOTIFY_GLOBAL
+SNG0296,Midnight Drive,Armaan Malik,Desi Nights,Sad,English,Classical,151,2021,Yes,Yes,SPOTIFY_GLOBAL
+SNG0297,Dream Chaser,Anirudh,Infinity,Motivation,Punjabi,Hip-Hop,199,2019,No,Yes,SPOTIFY_GLOBAL
+SNG0298,Dil Ki Baat,AP Dhillon,Soul Beats,Romantic,Punjabi,Hip-Hop,212,2023,Yes,Yes,SPOTIFY_GLOBAL
+SNG0299,Lonely Road,Ed Sheeran,Global Hits,Motivation,English,Hip-Hop,295,2017,No,Yes,SPOTIFY_GLOBAL
+SNG0300,Rise Again,Arijit Singh,Global Hits,Sad,Tamil,Classical,394,2020,Yes,No,SPOTIFY_GLOBAL
+SNG0301,Silent Tears,Shreya Ghoshal,Infinity,Emotional,English,EDM,305,2020,Yes,No,SPOTIFY_GLOBAL
+SNG0302,Echoes of You,Arijit Singh,Global Hits,Motivation,Telugu,EDM,378,2018,Yes,Yes,SPOTIFY_GLOBAL
+SNG0303,Dil Ki Baat,Armaan Malik,Infinity,Chill,English,Rock,292,2025,Yes,Yes,SPOTIFY_GLOBAL
+SNG0304,Love Symphony,Anirudh,Desi Nights,Sad,Tamil,Hip-Hop,348,2017,Yes,Yes,SPOTIFY_GLOBAL
+SNG0305,Fire Within,Arijit Singh,Desi Nights,Chill,Telugu,Hip-Hop,260,2022,No,Yes,SPOTIFY_GLOBAL
+SNG0306,Love Symphony,Anirudh,Global Hits,Romantic,Tamil,Rock,202,2024,No,Yes,SPOTIFY_GLOBAL
+SNG0307,Summer Beats,Shreya Ghoshal,Global Hits,Party,Punjabi,Classical,145,2015,Yes,No,SPOTIFY_GLOBAL
+SNG0308,Dream Chaser,Sid Sriram,Desi Nights,Romantic,Tamil,Rock,342,2023,Yes,No,SPOTIFY_GLOBAL
+SNG0309,Silent Tears,Ed Sheeran,Global Hits,Motivation,Hindi,Classical,215,2022,No,No,SPOTIFY_GLOBAL
+SNG0310,Silent Tears,Armaan Malik,Desi Nights,Romantic,Punjabi,EDM,408,2015,No,No,SPOTIFY_GLOBAL
+SNG0311,Love Symphony,Taylor Swift,Soul Beats,Romantic,Hindi,Rock,319,2020,Yes,Yes,SPOTIFY_GLOBAL
+SNG0312,Echoes of You,Taylor Swift,Global Hits,Chill,Hindi,EDM,124,2019,No,No,SPOTIFY_GLOBAL
+SNG0313,Urban Nights,AP Dhillon,Desi Nights,Romantic,English,Classical,392,2015,Yes,No,SPOTIFY_GLOBAL
+SNG0314,Summer Beats,Sid Sriram,Desi Nights,Emotional,Telugu,Hip-Hop,244,2024,Yes,Yes,SPOTIFY_GLOBAL
+SNG0315,Broken Strings,Anirudh,Infinity,Chill,Hindi,Indie,201,2024,Yes,No,SPOTIFY_GLOBAL
+SNG0316,Midnight Drive,AP Dhillon,Global Hits,Sad,Punjabi,Classical,163,2023,Yes,Yes,SPOTIFY_GLOBAL
+SNG0317,Echoes of You,Shreya Ghoshal,Infinity,Motivation,Tamil,Rock,257,2020,No,Yes,SPOTIFY_GLOBAL
+SNG0318,Urban Nights,Taylor Swift,Desi Nights,Romantic,Tamil,Indie,261,2021,No,No,SPOTIFY_GLOBAL
+SNG0319,Summer Beats,Sid Sriram,Desi Nights,Emotional,English,Indie,180,2015,No,Yes,SPOTIFY_GLOBAL
+SNG0320,Love Symphony,Shreya Ghoshal,Viral Vibes,Party,Hindi,Pop,341,2020,No,No,SPOTIFY_GLOBAL
+SNG0321,Broken Strings,Anirudh,Infinity,Romantic,Tamil,EDM,320,2022,No,Yes,SPOTIFY_GLOBAL
+SNG0322,Love Symphony,Armaan Malik,Desi Nights,Motivation,Tamil,Classical,256,2016,Yes,No,SPOTIFY_GLOBAL
+SNG0323,Rise Again,Anirudh,Desi Nights,Chill,English,Classical,191,2024,No,No,SPOTIFY_GLOBAL
+SNG0324,Dream Chaser,Armaan Malik,Desi Nights,Emotional,Punjabi,Hip-Hop,177,2022,No,Yes,SPOTIFY_GLOBAL
+SNG0325,Summer Beats,Arijit Singh,Global Hits,Emotional,Hindi,Classical,377,2018,No,No,SPOTIFY_GLOBAL
+SNG0326,Fire Within,Anirudh,Global Hits,Chill,Punjabi,Rock,292,2022,Yes,No,SPOTIFY_GLOBAL
+SNG0327,Dil Ki Baat,AP Dhillon,Melody Lane,Emotional,Hindi,Rock,150,2016,Yes,No,SPOTIFY_GLOBAL
+SNG0328,Silent Tears,Arijit Singh,Global Hits,Sad,Telugu,Rock,158,2018,Yes,Yes,SPOTIFY_GLOBAL
+SNG0329,Fire Within,Sid Sriram,Soul Beats,Emotional,Punjabi,Classical,407,2018,Yes,Yes,SPOTIFY_GLOBAL
+SNG0330,Urban Nights,Ed Sheeran,Melody Lane,Romantic,Telugu,EDM,237,2024,No,Yes,SPOTIFY_GLOBAL
+SNG0331,Echoes of You,Shreya Ghoshal,Global Hits,Romantic,English,Indie,129,2020,No,No,SPOTIFY_GLOBAL
+SNG0332,Dream Chaser,Shreya Ghoshal,Soul Beats,Party,Telugu,Rock,256,2016,No,Yes,SPOTIFY_GLOBAL
+SNG0333,Fire Within,AP Dhillon,Global Hits,Romantic,Tamil,Classical,159,2021,No,No,SPOTIFY_GLOBAL
+SNG0334,Fire Within,Anirudh,Infinity,Emotional,English,Rock,173,2016,Yes,Yes,SPOTIFY_GLOBAL
+SNG0335,Love Symphony,Shreya Ghoshal,Infinity,Emotional,Punjabi,Indie,199,2022,Yes,Yes,SPOTIFY_GLOBAL
+SNG0336,Echoes of You,Anirudh,Soul Beats,Motivation,Punjabi,Rock,183,2025,No,No,SPOTIFY_GLOBAL
+SNG0337,Broken Strings,Ed Sheeran,Soul Beats,Party,Telugu,EDM,313,2024,Yes,No,SPOTIFY_GLOBAL
+SNG0338,Dil Ki Baat,Taylor Swift,Soul Beats,Chill,Punjabi,Classical,303,2018,Yes,No,SPOTIFY_GLOBAL
+SNG0339,Dream Chaser,Shreya Ghoshal,Desi Nights,Sad,Punjabi,Classical,297,2022,No,Yes,SPOTIFY_GLOBAL
+SNG0340,Dream Chaser,Ed Sheeran,Desi Nights,Party,Tamil,Pop,212,2016,Yes,No,SPOTIFY_GLOBAL
+SNG0341,Dil Ki Baat,Anirudh,Infinity,Party,Hindi,Classical,369,2023,Yes,No,SPOTIFY_GLOBAL
+SNG0342,Love Symphony,Sid Sriram,Infinity,Chill,English,Indie,317,2021,No,No,SPOTIFY_GLOBAL
+SNG0343,Echoes of You,Taylor Swift,Global Hits,Motivation,Tamil,Pop,219,2022,No,Yes,SPOTIFY_GLOBAL
+SNG0344,Silent Tears,Anirudh,Infinity,Motivation,English,EDM,278,2023,Yes,No,SPOTIFY_GLOBAL
+SNG0345,Urban Nights,Arijit Singh,Viral Vibes,Party,Hindi,Indie,202,2015,Yes,No,SPOTIFY_GLOBAL
+SNG0346,Lonely Road,Ed Sheeran,Desi Nights,Emotional,Tamil,Classical,247,2020,No,Yes,SPOTIFY_GLOBAL
+SNG0347,Rise Again,Armaan Malik,Desi Nights,Party,Tamil,Pop,417,2020,Yes,Yes,SPOTIFY_GLOBAL
+SNG0348,Love Symphony,Taylor Swift,Soul Beats,Party,Hindi,Classical,326,2024,No,No,SPOTIFY_GLOBAL
+SNG0349,Urban Nights,Taylor Swift,Melody Lane,Motivation,Tamil,Pop,290,2025,No,Yes,SPOTIFY_GLOBAL
+SNG0350,Summer Beats,Armaan Malik,Melody Lane,Motivation,Hindi,Indie,138,2015,No,Yes,SPOTIFY_GLOBAL
+SNG0351,Dil Ki Baat,Armaan Malik,Viral Vibes,Motivation,Telugu,Indie,171,2022,No,No,SPOTIFY_GLOBAL
+SNG0352,Echoes of You,Ed Sheeran,Desi Nights,Party,Punjabi,Indie,304,2025,No,No,SPOTIFY_GLOBAL
+SNG0353,Midnight Drive,Ed Sheeran,Desi Nights,Chill,Hindi,Indie,229,2021,No,No,SPOTIFY_GLOBAL
+SNG0354,Broken Strings,Sid Sriram,Desi Nights,Chill,Telugu,Rock,374,2019,Yes,Yes,SPOTIFY_GLOBAL
+SNG0355,Dream Chaser,Arijit Singh,Melody Lane,Party,Punjabi,Classical,166,2015,Yes,No,SPOTIFY_GLOBAL
+SNG0356,Dream Chaser,Ed Sheeran,Soul Beats,Party,Tamil,Classical,134,2019,Yes,No,SPOTIFY_GLOBAL
+SNG0357,Silent Tears,Armaan Malik,Melody Lane,Chill,Tamil,Indie,347,2016,Yes,No,SPOTIFY_GLOBAL
+SNG0358,Dil Ki Baat,Shreya Ghoshal,Soul Beats,Party,Tamil,Rock,381,2017,Yes,No,SPOTIFY_GLOBAL
+SNG0359,Summer Beats,Armaan Malik,Global Hits,Party,English,Pop,242,2017,No,Yes,SPOTIFY_GLOBAL
+SNG0360,Silent Tears,Shreya Ghoshal,Melody Lane,Chill,Punjabi,EDM,366,2023,No,Yes,SPOTIFY_GLOBAL
+SNG0361,Rise Again,Shreya Ghoshal,Soul Beats,Sad,Telugu,Hip-Hop,347,2017,No,Yes,SPOTIFY_GLOBAL
+SNG0362,Broken Strings,Sid Sriram,Soul Beats,Motivation,Hindi,EDM,387,2023,No,Yes,SPOTIFY_GLOBAL
+SNG0363,Fire Within,Anirudh,Desi Nights,Sad,Hindi,Classical,338,2018,Yes,No,SPOTIFY_GLOBAL
+SNG0364,Rise Again,Anirudh,Viral Vibes,Motivation,Telugu,Pop,282,2015,No,No,SPOTIFY_GLOBAL
+SNG0365,Lonely Road,Taylor Swift,Soul Beats,Chill,Punjabi,Pop,366,2018,Yes,Yes,SPOTIFY_GLOBAL
+SNG0366,Broken Strings,Shreya Ghoshal,Viral Vibes,Emotional,English,Classical,380,2016,Yes,No,SPOTIFY_GLOBAL
+SNG0367,Midnight Drive,Shreya Ghoshal,Infinity,Motivation,English,Hip-Hop,224,2024,Yes,Yes,SPOTIFY_GLOBAL
+SNG0368,Midnight Drive,Arijit Singh,Infinity,Party,Tamil,Hip-Hop,200,2017,Yes,Yes,SPOTIFY_GLOBAL
+SNG0369,Love Symphony,Anirudh,Infinity,Party,English,Pop,247,2017,Yes,Yes,SPOTIFY_GLOBAL
+SNG0370,Love Symphony,Shreya Ghoshal,Global Hits,Romantic,Telugu,Indie,202,2016,Yes,No,SPOTIFY_GLOBAL
+SNG0371,Echoes of You,Shreya Ghoshal,Desi Nights,Motivation,English,Classical,127,2017,No,No,SPOTIFY_GLOBAL
+SNG0372,Midnight Drive,Shreya Ghoshal,Soul Beats,Romantic,Telugu,Classical,381,2024,Yes,Yes,SPOTIFY_GLOBAL
+SNG0373,Urban Nights,Arijit Singh,Melody Lane,Party,Tamil,Rock,246,2024,No,No,SPOTIFY_GLOBAL
+SNG0374,Rise Again,AP Dhillon,Soul Beats,Chill,Telugu,Pop,420,2023,Yes,No,SPOTIFY_GLOBAL
+SNG0375,Summer Beats,Sid Sriram,Desi Nights,Party,English,Rock,132,2018,No,No,SPOTIFY_GLOBAL
+SNG0376,Rise Again,Taylor Swift,Viral Vibes,Motivation,English,Pop,166,2025,No,Yes,SPOTIFY_GLOBAL
+SNG0377,Summer Beats,Shreya Ghoshal,Infinity,Motivation,Hindi,Pop,233,2025,No,No,SPOTIFY_GLOBAL
+SNG0378,Dil Ki Baat,Armaan Malik,Viral Vibes,Sad,Hindi,Hip-Hop,415,2025,Yes,No,SPOTIFY_GLOBAL
+SNG0379,Dream Chaser,Sid Sriram,Soul Beats,Emotional,Telugu,Indie,383,2018,No,Yes,SPOTIFY_GLOBAL
+SNG0380,Dream Chaser,Sid Sriram,Soul Beats,Romantic,English,Pop,147,2023,Yes,No,SPOTIFY_GLOBAL
+SNG0381,Silent Tears,Anirudh,Viral Vibes,Romantic,Punjabi,EDM,276,2016,No,Yes,SPOTIFY_GLOBAL
+SNG0382,Fire Within,Armaan Malik,Soul Beats,Sad,Telugu,EDM,261,2019,Yes,Yes,SPOTIFY_GLOBAL
+SNG0383,Love Symphony,Taylor Swift,Soul Beats,Emotional,Punjabi,Pop,415,2018,Yes,No,SPOTIFY_GLOBAL
+SNG0384,Urban Nights,Sid Sriram,Melody Lane,Romantic,Tamil,EDM,407,2020,Yes,No,SPOTIFY_GLOBAL
+SNG0385,Dil Ki Baat,Armaan Malik,Melody Lane,Party,Hindi,Hip-Hop,213,2019,Yes,No,SPOTIFY_GLOBAL
+SNG0386,Echoes of You,Anirudh,Desi Nights,Emotional,Telugu,Hip-Hop,341,2025,No,No,SPOTIFY_GLOBAL
+SNG0387,Echoes of You,Taylor Swift,Desi Nights,Sad,English,Rock,350,2015,Yes,Yes,SPOTIFY_GLOBAL
+SNG0388,Love Symphony,Arijit Singh,Desi Nights,Chill,Telugu,Indie,267,2024,Yes,No,SPOTIFY_GLOBAL
+SNG0389,Broken Strings,Shreya Ghoshal,Infinity,Motivation,Tamil,Rock,278,2020,Yes,Yes,SPOTIFY_GLOBAL
+SNG0390,Summer Beats,Sid Sriram,Melody Lane,Party,English,Classical,367,2022,Yes,No,SPOTIFY_GLOBAL
+SNG0391,Dil Ki Baat,Anirudh,Soul Beats,Sad,Tamil,Hip-Hop,212,2015,No,Yes,SPOTIFY_GLOBAL
+SNG0392,Fire Within,AP Dhillon,Viral Vibes,Emotional,Punjabi,Rock,364,2016,Yes,Yes,SPOTIFY_GLOBAL
+SNG0393,Dil Ki Baat,Anirudh,Global Hits,Romantic,Tamil,Rock,337,2015,No,No,SPOTIFY_GLOBAL
+SNG0394,Silent Tears,Armaan Malik,Melody Lane,Sad,English,EDM,397,2024,Yes,Yes,SPOTIFY_GLOBAL
+SNG0395,Lonely Road,Arijit Singh,Melody Lane,Chill,Tamil,EDM,211,2023,No,Yes,SPOTIFY_GLOBAL
+SNG0396,Midnight Drive,Anirudh,Infinity,Emotional,Telugu,Rock,303,2023,No,Yes,SPOTIFY_GLOBAL
+SNG0397,Summer Beats,Ed Sheeran,Infinity,Emotional,Hindi,Indie,194,2019,Yes,No,SPOTIFY_GLOBAL
+SNG0398,Broken Strings,Taylor Swift,Melody Lane,Motivation,English,Rock,206,2024,No,Yes,SPOTIFY_GLOBAL
+SNG0399,Echoes of You,AP Dhillon,Soul Beats,Romantic,English,EDM,164,2018,Yes,No,SPOTIFY_GLOBAL
+SNG0400,Rise Again,Taylor Swift,Soul Beats,Sad,Telugu,EDM,306,2020,Yes,Yes,SPOTIFY_GLOBAL
